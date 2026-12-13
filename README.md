@@ -2,7 +2,7 @@
 
 ## Demo
 
-**2:00 · English narration and captions · Czech interface**
+**[Watch with chapters](https://jandub-code.github.io/Brainstorming-Agent/)** · 2:00 · English narration and captions · Czech interface
 
 Turn on sound for the voiceover. [Download MP4](https://raw.githubusercontent.com/JanDub-code/Brainstorming-Agent/main/docs/demo.mp4) · [Project report (PDF, Czech)](docs/report.pdf) · [Run locally](#run-locally) · [Experiment data](brainstorming-agent/pilot-cli)
 

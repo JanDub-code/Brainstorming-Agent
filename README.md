@@ -1,14 +1,18 @@
 # Brainstorming Agent
 
-**[▶ Watch the two-minute demo](https://jandub-code.github.io/Brainstorming-Agent/)** · [Download MP4](https://raw.githubusercontent.com/JanDub-code/Brainstorming-Agent/main/docs/demo.mp4) · [Project report (PDF, Czech)](docs/report.pdf) · [Run locally](#run-locally) · [Experiment data](brainstorming-agent/pilot-cli)
+## Demo
 
-[![Play the demo: The AI suggests. We decide.](docs/preview.jpg)](https://jandub-code.github.io/Brainstorming-Agent/)
+**2:00 · English narration and captions · Czech interface**
+
+Turn on sound for the voiceover. [Download MP4](https://raw.githubusercontent.com/JanDub-code/Brainstorming-Agent/main/docs/demo.mp4) · [Project report (PDF, Czech)](docs/report.pdf) · [Run locally](#run-locally) · [Experiment data](brainstorming-agent/pilot-cli)
+
+https://github.com/user-attachments/assets/cf88f968-ca46-43d3-99bb-f2bce79bc1ad
 
 **Who agreed to build reminders?** Nina asked for a simple app for students. By the end of one chat, a suggestion had become a core feature without anyone agreeing to it.
 
 Brainstorming Agent keeps **decisions, suggestions and open questions** separate. Nina can switch from web to mobile without losing her budget or deadline. Before deciding how often to sync exam dates, she has a more important question to answer: will the school grant access to its calendar?
 
-The [video](https://jandub-code.github.io/Brainstorming-Agent/) follows a fictional student through a scripted replay of the working prototype. It has English narration and captions, with the original Czech interface. The live application runs locally; the page hosts the demo only.
+The video follows a fictional student through a scripted replay of the working prototype. The live application runs locally.
 
 ## How it works
 

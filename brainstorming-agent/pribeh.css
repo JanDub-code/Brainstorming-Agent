@@ -1,0 +1,29 @@
+* {box-sizing:border-box}
+.book {background:#0b1b2c; border-radius:18px; color:#f1f7ff; font:16px/1.45 "Segoe UI",sans-serif;
+  container-type:inline-size; display:flex; flex-direction:column; overflow:hidden; color-scheme:dark; outline-offset:-3px}
+.book:is(:fullscreen,[popover]) {position:fixed; inset:0; width:100vw; height:100dvh; padding:0; border:0; margin:0; border-radius:0}
+.book::backdrop {background:#081420}
+.page {display:grid; flex:1; min-height:0; place-items:center}
+.page img {display:block; width:100%; max-height:72vh; aspect-ratio:16/9; object-fit:contain}
+.book:is(:fullscreen,[popover]) .page img {max-height:calc(100dvh - 84px)}
+.controls {display:flex; align-items:center; gap:9px; background:#11283c; padding:14px 20px; border-top:1px solid #28465c}
+button,select {font:inherit; border:1px solid #38536c; border-radius:10px; height:43px; background:#163249;
+  cursor:pointer; padding:0 15px; color:inherit; min-width:0}
+button:hover,select:hover {border-color:#68e7bc}
+button:disabled {opacity:.36;cursor:default}
+button:focus-visible,select:focus-visible {outline:3px solid #ffcb81}
+#back,#next {font-size:26px}
+#auto {background:#68e7bc;color:#0b1b2c;font-weight:600;min-width:106px}
+#chapter {flex:1}
+#reading {display:none}
+@media (prefers-reduced-motion:no-preference) {
+ .page img {animation:turn .38s ease-out both}
+ @keyframes turn {from {opacity:.2;transform:translateX(10px)}}
+}
+@container(max-width:680px) {
+ .controls {flex-wrap:wrap; padding:10px; gap:6px}
+ button,select {padding:0 8px; font-size:14px}
+ #chapter {order:-1;flex-basis:100%}
+ #auto {flex:1}
+ #reading {display:block; margin:0; padding:14px 16px; overflow:auto; overflow-wrap:anywhere; white-space:pre-line}
+}

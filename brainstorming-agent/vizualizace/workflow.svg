@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Od nápadu k jasnému záměru</title>
+  <desc id="desc">Příklad rozhovoru. Po porozumění záměru a výběru směru agent prověří předpoklady. Při problému hledá další možnosti, jinak upřesní rozhodnutí. Když ve shrnutí něco podstatného chybí, vrátí se k předpokladům. Výsledek odlišuje potvrzená rozhodnutí od návrhů a otevřených bodů.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#181937"/><stop offset="1" stop-color="#0b1021"/>
+    </linearGradient>
+    <linearGradient id="result">
+      <stop stop-color="#203d41"/><stop offset="1" stop-color="#132836"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto">
+      <path d="M0 0 5 2.5 0 5Z" fill="#c6ccf6"/>
+    </marker>
+    <marker id="return" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto">
+      <path d="M0 0 5 2.5 0 5Z" fill="#ffc16b"/>
+    </marker>
+    <style>
+      text { font-family: Inter, 'DejaVu Sans', sans-serif; fill: #f7f8ff; }
+      .tag { fill:#baafff; font-size:23px; font-weight:700; letter-spacing:4px; }
+      .head { font-size:72px; font-weight:700; letter-spacing:-2px; }
+      .note { fill:#c2c9e6; font-size:30px; }
+      .card { fill:#212644; stroke:#494e73; stroke-width:2; }
+      .node { text-anchor:middle; font-size:34px; font-weight:600; }
+      .icon { stroke:#b6a8ff; stroke-width:4; stroke-linejoin:round; stroke-linecap:round; fill:none; }
+      .flow { fill:none; stroke:#c6ccf6; stroke-width:4; marker-end:url(#arrow); }
+      .loop { fill:none; stroke:#ffc16b; stroke-width:4; marker-end:url(#return); }
+      .back { fill:#ffcc87; font-size:27px; font-weight:600; }
+    </style>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#background)"/>
+  <g id="header">
+    <g transform="translate(104 81)" fill="none" stroke="#ad9dff" stroke-width="4">
+      <circle r="7"/><path d="M7 0H19Q26 0 26 -8T33 -16H44M19 0Q26 0 26 8T33 16H44"/>
+      <circle cx="51" cy="-16" r="7"/><circle cx="51" cy="16" r="7"/>
+    </g>
+    <text class="tag" x="188" y="90">BRAINSTORMING AGENT  /  REŽIM C</text>
+    <text class="head" x="92" y="188">Od nápadu k jasnému záměru</text>
+    <text class="note" x="96" y="247">Jeden rozhovor, různé cesty. Když už máš směr, můžeš začít rovnou u předpokladů.</text>
+  </g>
+  <g id="connections">
+    <path class="flow" d="M449 386H547"/><path class="flow" d="M907 386H1005"/>
+    <path class="flow" d="M1365 386H1463"/><path class="flow" d="M1653 477V553"/>
+    <path class="flow" d="M1463 646H1378"/><path class="flow" d="M992 646H907"/>
+    <path class="flow" d="M547 646H449"/><path class="flow" d="M193 737V858"/>
+    <path class="loop" d="M1185 536V477"/>
+    <path class="loop" d="M349 737V766Q349 794 377 794H750 M1252 794H1625Q1653 794 1653 766V737"/>
+    <text class="back" x="1207" y="516">Ano</text>
+    <text x="952" y="625" text-anchor="middle" style="font-size:27px;font-weight:600">Ne</text>
+    <text class="back" x="1001" y="804" text-anchor="middle">Chybí podstatné rozhodnutí</text>
+  </g>
+  <g id="idea" class="node" transform="translate(96 304)">
+    <rect width="342" height="164" rx="34" fill="#30285e" stroke="#9e8aff" stroke-width="2"/>
+    <path class="icon" d="M171 19Q171 41 193 41Q171 41 171 63Q171 41 149 41Q171 41 171 19Z M192 18V29M186 24H198"/>
+    <text x="171" y="104">Vágní nápad</text><text x="171" y="144">uživatele</text>
+  </g>
+  <g id="explore" class="node" transform="translate(554 304)">
+    <rect class="card" width="342" height="164" rx="28"/>
+    <g class="icon"><circle cx="166" cy="37" r="17"/><path d="M178 49L192 63"/></g>
+    <text x="171" y="104">Porozumění</text><text x="171" y="144">záměru</text>
+  </g>
+  <g id="ideate" class="node" transform="translate(1012 304)">
+    <rect class="card" width="346" height="164" rx="28"/>
+    <path class="icon" d="M173 62V21M164 30L173 21 182 30M173 61Q173 42 151 42H147L155 34M147 42L155 50M173 61Q173 42 195 42H199L191 34M199 42L191 50"/>
+    <text x="173" y="104">Hledání</text><text x="173" y="144">možností</text>
+  </g>
+  <g id="choose" class="node" transform="translate(1470 304)">
+    <rect class="card" width="354" height="164" rx="28"/>
+    <path class="icon" d="M159 60L196 23M169 23H196V50"/>
+    <text x="177" y="104">Výběr</text><text x="177" y="144">směru</text>
+  </g>
+  <g id="challenge" class="node" transform="translate(1470 564)">
+    <rect width="354" height="164" rx="28" fill="#563fc1" stroke="#a692ff" stroke-width="2"/>
+    <path class="icon" style="stroke:#fff" d="M177 18L197 26V38Q197 51 177 63Q157 51 157 38V26Z M168 39L174 45 185 33"/>
+    <text x="177" y="104">Prověření</text><text x="177" y="144">předpokladů</text>
+  </g>
+  <g id="decision" class="node" transform="translate(1185 646)">
+    <path fill="#392f30" stroke="#ffc16b" stroke-width="2.5" d="M-184 0L-111 -98H111L184 0 111 98H-111Z"/>
+    <text y="-9" style="fill:#ffcc87">Objeven</text><text y="36" style="fill:#ffcc87">problém?</text>
+  </g>
+  <g id="refine" class="node" transform="translate(554 564)">
+    <rect class="card" width="342" height="164" rx="28"/>
+    <g class="icon"><path d="M150 31H158M174 31H192M150 52H173M188 52H192"/><circle cx="165" cy="31" r="7"/><circle cx="181" cy="52" r="7"/></g>
+    <text x="171" y="104">Upřesnění</text><text x="171" y="144">rozhodnutí</text>
+  </g>
+  <g id="summarize" class="node" transform="translate(96 564)">
+    <rect class="card" width="342" height="164" rx="28"/>
+    <path class="icon" d="M148 29L154 35 165 23M174 29H194M148 53L154 59 165 47M174 53H194"/>
+    <text x="171" y="104">Kontrola mezer</text><text x="171" y="144">a shrnutí</text>
+  </g>
+  <g id="outcome" transform="translate(96 866)">
+    <rect width="1728" height="136" rx="28" fill="url(#result)" stroke="#428c89" stroke-width="2"/>
+    <g class="icon" style="stroke:#82efcc"><circle cx="74" cy="68" r="29"/><path d="M60 68L70 78 89 58"/></g>
+    <text x="134" y="83" style="font-weight:700;font-size:43px;fill:#9cf3d6">Výsledný záměr</text>
+    <path d="M548 35V101" stroke="#428c89" stroke-width="2"/>
+    <text x="598" y="79" style="font-size:31px">Dohody jsou oddělené od návrhů a otevřených otázek.</text>
+  </g>
+</svg>

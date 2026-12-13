@@ -1,0 +1,15 @@
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+# Nezahazovat běžící tah při dalším kliknutí nad stejným stavem.
+fastReruns = false
+
+[client]
+# Bez vývojových prvků (Deploy, Rerun) v liště; přepínač tématu a tisk zůstávají.
+# Pro vývoj: streamlit run app.py --client.toolbarMode developer
+toolbarMode = "viewer"

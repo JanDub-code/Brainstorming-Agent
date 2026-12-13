@@ -1,0 +1,9 @@
+.tree {overflow:auto; max-height:430px; background:#091726; border-radius:14px; scrollbar-color:#44627b #091726}
+.tree svg {display:block; margin:auto}
+.tree g {cursor:pointer; outline:none}
+.tree g:focus-visible rect, .tree g:hover rect {stroke:white; stroke-width:2.5}
+@media (prefers-reduced-motion:no-preference) {
+ .tree rect {transition:stroke .18s ease}
+ .tree path {animation:branch .5s ease-out}
+ @keyframes branch {from {opacity:0}}
+}

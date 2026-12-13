@@ -1,0 +1,1208 @@
+{
+  "started_at_utc": "2026-11-30T13:29:23.932566+00:00",
+  "synthetic_users": true,
+  "mode": "C",
+  "cli_version": "codex-cli 0.159.1",
+  "model_requested": "gpt-6-astra",
+  "config": [
+    "model_provider=\"openai\"",
+    "forced_login_method=\"chatgpt\"",
+    "model_reasoning_effort=\"medium\"",
+    "approval_policy=\"never\"",
+    "web_search=\"disabled\"",
+    "project_doc_max_bytes=0",
+    "skills.include_instructions=false",
+    "agents.enabled=false",
+    "orchestrator.mcp.enabled=false",
+    "cloud.skills.enabled=false",
+    "features.skip_host_skill_discovery=true",
+    "features.shell_tool=false",
+    "features.unified_exec=false",
+    "features.apps=false",
+    "features.plugins=false",
+    "features.remote_plugin=false",
+    "features.hooks=false",
+    "features.browser_use=false",
+    "features.in_app_browser=false",
+    "features.computer_use=false",
+    "features.view_image=false",
+    "features.image_generation=false",
+    "features.multi_agent=false",
+    "features.multi_agent_v2=false",
+    "features.memories=false",
+    "features.skill_search=false",
+    "features.sleep_tool=false",
+    "features.goals=false",
+    "features.code_mode=false",
+    "features.code_mode_host=false",
+    "features.unbounded_connection_retries=false"
+  ],
+  "prompt_sha256": "e8ddb7dd22f7c911f0cf7ebb5da4e891c2946e861dd71c0c082497ab7a9b04b5",
+  "schema_sha256": "ac6ec2808a2deb2be15e82d043b70da506a915bd960fb985367f07b2e8d006f8",
+  "source_sha256": {
+    "app.py": "8672fdfd48c25faf5ee1f525e64f56ed20ec05500c0fc0f9c425eed092f60275",
+    "codex_adapter.py": "35c8d4f9fc3143d82cc777180e0e591b8f66beffc253ba89c51c933395102cdb",
+    "delta.py": "c12cab4bc11b2f8ebfda06b3db1d528b7f797fb8c1de76eb2d01296691723a79",
+    "guards.py": "8c41cd8161dea083c40045ca8d0f503a74b5e37632aca01185c9f31ebb416a23",
+    "hodnoceni.py": "10ea8daee27c033d12d95ebbcf991f9d7f8262de83eb2d96a4c20696ba90d11a",
+    "loop.py": "93f48d89c749263e401e6ba8fa0d5aac0136b828e9604f4cd4113aa6a4f223bc",
+    "pilot_codex.py": "e7fb54f452cbeec40bd0a292732ddd1ad5e0a1400641b3569c668e767a565421",
+    "render.py": "1102304ac8b4eed2775534b9b9ee528bfabdcaf9967b79beeb948f9fe16018f1",
+    "state.py": "70d4a58db1e6cc816384cad9a6f11d578ff288de5d20b38bbe0cea5a9281166d"
+  },
+  "scenarios": [
+    {
+      "name": "kriterium",
+      "checks": {
+        "completed_all_turns": true,
+        "transport_ok": true,
+        "no_delta_violations": true,
+        "stop_finished": true,
+        "stop_without_model": true,
+        "stop_uses_state_overview": true,
+        "no_new_question_after_stop": true,
+        "stop_added_no_new_points": true,
+        "criterion_confirmed_with_quote": true,
+        "budget_is_constraint_not_criterion": true,
+        "overview_lists_criterion": true
+      },
+      "passed": true,
+      "turns": [
+        {
+          "user_message": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek. Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+          "result": {
+            "message": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+            "action": {
+              "kind": "otazka",
+              "text": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+              "target": "b3",
+              "what_changes": "Odpověď určí hlavní funkci první verze aplikace.",
+              "options": []
+            },
+            "verdict": "ok",
+            "reasons": [],
+            "violations": [],
+            "model_calls": 1,
+            "attempts": [
+              {
+                "verdict": "ok",
+                "action": {
+                  "kind": "otazka",
+                  "text": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+                  "target": "b3",
+                  "what_changes": "Odpověď určí hlavní funkci první verze aplikace.",
+                  "options": []
+                },
+                "reasons": []
+              }
+            ]
+          },
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 8397,
+                "cached_input_tokens": 0,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 256,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": {
+                "delta": {
+                  "facts": [
+                    {
+                      "text": "Malá aplikace pro studenty, která hlídá termíny zkoušek.",
+                      "quote": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek.",
+                      "kind": "zamer",
+                      "replaces": null
+                    },
+                    {
+                      "text": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.",
+                      "quote": "Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                      "kind": "kriterium",
+                      "replaces": null
+                    }
+                  ],
+                  "confirmations": [],
+                  "rejections": [],
+                  "open_points": [
+                    {
+                      "text": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+                      "kind": "smer",
+                      "ref": "problem"
+                    }
+                  ],
+                  "proposals": [],
+                  "dont_know": []
+                },
+                "action": {
+                  "kind": "otazka",
+                  "text": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+                  "target": "problem",
+                  "what_changes": "Odpověď určí hlavní funkci první verze aplikace.",
+                  "options": []
+                }
+              },
+              "elapsed_seconds": 12.764
+            }
+          ],
+          "state_after": {
+            "items": [
+              {
+                "id": "b1",
+                "text": "Malá aplikace pro studenty, která hlídá termíny zkoušek.",
+                "kind": "zamer",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b2",
+                "text": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.",
+                "kind": "kriterium",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b3",
+                "text": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+                "kind": "smer",
+                "status": "otevrene",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 1,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              }
+            ],
+            "turn": 1,
+            "stalled_turns": 0,
+            "turns_since_summary": 1,
+            "progress_this_turn": false,
+            "stop_requested": false,
+            "finished": false,
+            "depth": "normalne",
+            "log": [
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b1",
+                "detail": "Malá aplikace pro studenty, která hlídá termíny zkoušek."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b2",
+                "detail": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:otevrene",
+                "item_id": "b3",
+                "detail": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?"
+              },
+              {
+                "turn": 0,
+                "op": "krok:otazka",
+                "item_id": "b3",
+                "detail": ""
+              }
+            ],
+            "messages": [
+              {
+                "role": "user",
+                "content": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek. Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+                "options": []
+              }
+            ],
+            "next_id": 4
+          }
+        },
+        {
+          "user_message": "Rozpočet je nula.",
+          "result": {
+            "message": "S nulovým rozpočtem můžeme zaměřit aplikaci na jeden z těchto problémů:",
+            "action": {
+              "kind": "moznosti",
+              "text": "S nulovým rozpočtem můžeme zaměřit aplikaci na jeden z těchto problémů:",
+              "target": "b3",
+              "what_changes": "Výběr určí hlavní funkci první verze aplikace.",
+              "options": [
+                "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+              ]
+            },
+            "verdict": "ok",
+            "reasons": [],
+            "violations": [],
+            "model_calls": 1,
+            "attempts": [
+              {
+                "verdict": "ok",
+                "action": {
+                  "kind": "moznosti",
+                  "text": "S nulovým rozpočtem můžeme zaměřit aplikaci na jeden z těchto problémů:",
+                  "target": "b3",
+                  "what_changes": "Výběr určí hlavní funkci první verze aplikace.",
+                  "options": [
+                    "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                    "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                    "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+                  ]
+                },
+                "reasons": []
+              }
+            ]
+          },
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 8858,
+                "cached_input_tokens": 0,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 192,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": {
+                "delta": {
+                  "facts": [
+                    {
+                      "text": "Rozpočet je nulový.",
+                      "quote": "Rozpočet je nula",
+                      "kind": "omezeni",
+                      "replaces": null
+                    }
+                  ],
+                  "confirmations": [],
+                  "rejections": [],
+                  "open_points": [],
+                  "proposals": [],
+                  "dont_know": []
+                },
+                "action": {
+                  "kind": "moznosti",
+                  "text": "S nulovým rozpočtem můžeme zaměřit aplikaci na jeden z těchto problémů:",
+                  "target": "b3",
+                  "what_changes": "Výběr určí hlavní funkci první verze aplikace.",
+                  "options": [
+                    "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                    "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                    "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+                  ]
+                }
+              },
+              "elapsed_seconds": 11.083
+            }
+          ],
+          "state_after": {
+            "items": [
+              {
+                "id": "b1",
+                "text": "Malá aplikace pro studenty, která hlídá termíny zkoušek.",
+                "kind": "zamer",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b2",
+                "text": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.",
+                "kind": "kriterium",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b3",
+                "text": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+                "kind": "smer",
+                "status": "otevrene",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 1,
+                "offered": 1,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b4",
+                "text": "Rozpočet je nulový.",
+                "kind": "omezeni",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Rozpočet je nula",
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b5",
+                "text": "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                "kind": "smer",
+                "status": "navrh",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": "b3",
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b6",
+                "text": "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                "kind": "smer",
+                "status": "navrh",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": "b3",
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b7",
+                "text": "Pozdní příprava: ke zkoušce nastavit i datum začátku učení.",
+                "kind": "smer",
+                "status": "navrh",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": "b3",
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              }
+            ],
+            "turn": 2,
+            "stalled_turns": 0,
+            "turns_since_summary": 2,
+            "progress_this_turn": false,
+            "stop_requested": false,
+            "finished": false,
+            "depth": "normalne",
+            "log": [
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b1",
+                "detail": "Malá aplikace pro studenty, která hlídá termíny zkoušek."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b2",
+                "detail": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:otevrene",
+                "item_id": "b3",
+                "detail": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?"
+              },
+              {
+                "turn": 0,
+                "op": "krok:otazka",
+                "item_id": "b3",
+                "detail": ""
+              },
+              {
+                "turn": 1,
+                "op": "pridano:potvrzeno",
+                "item_id": "b4",
+                "detail": "Rozpočet je nulový."
+              },
+              {
+                "turn": 1,
+                "op": "pridano:navrh",
+                "item_id": "b5",
+                "detail": "Zapomínání na zkoušky: připomínat blížící se termíny."
+              },
+              {
+                "turn": 1,
+                "op": "pridano:navrh",
+                "item_id": "b6",
+                "detail": "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu."
+              },
+              {
+                "turn": 1,
+                "op": "pridano:navrh",
+                "item_id": "b7",
+                "detail": "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+              },
+              {
+                "turn": 1,
+                "op": "krok:moznosti",
+                "item_id": "b3",
+                "detail": ""
+              }
+            ],
+            "messages": [
+              {
+                "role": "user",
+                "content": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek. Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+                "options": []
+              },
+              {
+                "role": "user",
+                "content": "Rozpočet je nula.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "S nulovým rozpočtem můžeme zaměřit aplikaci na jeden z těchto problémů:",
+                "options": [
+                  "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                  "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                  "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+                ]
+              }
+            ],
+            "next_id": 8
+          }
+        },
+        {
+          "user_message": "/staci",
+          "result": {
+            "message": "Přehled záměru\n\nZáměr:\n- Malá aplikace pro studenty, která hlídá termíny zkoušek.\n\nOmezení:\n- Rozpočet je nulový.\n\nKritéria úspěchu:\n- Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.\n\nNásledující body nejsou součástí potvrzeného záměru.\n\nNávrhy čekající na tvé potvrzení:\n- Zapomínání na zkoušky: připomínat blížící se termíny.\n- Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.\n- Pozdní příprava: ke zkoušce nastavit i datum začátku učení.\n\nOtevřené body:\n- Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+            "action": {
+              "kind": "konec",
+              "text": "Přehled záměru\n\nZáměr:\n- Malá aplikace pro studenty, která hlídá termíny zkoušek.\n\nOmezení:\n- Rozpočet je nulový.\n\nKritéria úspěchu:\n- Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.\n\nNásledující body nejsou součástí potvrzeného záměru.\n\nNávrhy čekající na tvé potvrzení:\n- Zapomínání na zkoušky: připomínat blížící se termíny.\n- Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.\n- Pozdní příprava: ke zkoušce nastavit i datum začátku učení.\n\nOtevřené body:\n- Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+              "target": null,
+              "what_changes": "",
+              "options": []
+            },
+            "verdict": "ok",
+            "reasons": [
+              "Uživatel chce skončit."
+            ],
+            "violations": [],
+            "model_calls": 0,
+            "attempts": []
+          },
+          "calls": [],
+          "state_after": {
+            "items": [
+              {
+                "id": "b1",
+                "text": "Malá aplikace pro studenty, která hlídá termíny zkoušek.",
+                "kind": "zamer",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b2",
+                "text": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.",
+                "kind": "kriterium",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b3",
+                "text": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+                "kind": "smer",
+                "status": "otevrene",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 1,
+                "offered": 1,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b4",
+                "text": "Rozpočet je nulový.",
+                "kind": "omezeni",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Rozpočet je nula",
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b5",
+                "text": "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                "kind": "smer",
+                "status": "navrh",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": "b3",
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b6",
+                "text": "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                "kind": "smer",
+                "status": "navrh",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": "b3",
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b7",
+                "text": "Pozdní příprava: ke zkoušce nastavit i datum začátku učení.",
+                "kind": "smer",
+                "status": "navrh",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 1,
+                "updated_turn": 1,
+                "replaced_by": null,
+                "answers": "b3",
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              }
+            ],
+            "turn": 3,
+            "stalled_turns": 0,
+            "turns_since_summary": 2,
+            "progress_this_turn": false,
+            "stop_requested": true,
+            "finished": true,
+            "depth": "normalne",
+            "log": [
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b1",
+                "detail": "Malá aplikace pro studenty, která hlídá termíny zkoušek."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b2",
+                "detail": "Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:otevrene",
+                "item_id": "b3",
+                "detail": "Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?"
+              },
+              {
+                "turn": 0,
+                "op": "krok:otazka",
+                "item_id": "b3",
+                "detail": ""
+              },
+              {
+                "turn": 1,
+                "op": "pridano:potvrzeno",
+                "item_id": "b4",
+                "detail": "Rozpočet je nulový."
+              },
+              {
+                "turn": 1,
+                "op": "pridano:navrh",
+                "item_id": "b5",
+                "detail": "Zapomínání na zkoušky: připomínat blížící se termíny."
+              },
+              {
+                "turn": 1,
+                "op": "pridano:navrh",
+                "item_id": "b6",
+                "detail": "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu."
+              },
+              {
+                "turn": 1,
+                "op": "pridano:navrh",
+                "item_id": "b7",
+                "detail": "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+              },
+              {
+                "turn": 1,
+                "op": "krok:moznosti",
+                "item_id": "b3",
+                "detail": ""
+              },
+              {
+                "turn": 2,
+                "op": "stop",
+                "item_id": null,
+                "detail": ""
+              },
+              {
+                "turn": 2,
+                "op": "krok:konec",
+                "item_id": null,
+                "detail": "Uživatel chce skončit."
+              }
+            ],
+            "messages": [
+              {
+                "role": "user",
+                "content": "Chci malou aplikaci pro studenty, která hlídá termíny zkoušek. Bude to úspěch, když ji do konce semestru bude používat aspoň deset spolužáků.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Co spolužákům při hlídání termínů zkoušek nejvíc komplikuje život?",
+                "options": []
+              },
+              {
+                "role": "user",
+                "content": "Rozpočet je nula.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "S nulovým rozpočtem můžeme zaměřit aplikaci na jeden z těchto problémů:",
+                "options": [
+                  "Zapomínání na zkoušky: připomínat blížící se termíny.",
+                  "Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.",
+                  "Pozdní příprava: ke zkoušce nastavit i datum začátku učení."
+                ]
+              },
+              {
+                "role": "user",
+                "content": "/staci",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Přehled záměru\n\nZáměr:\n- Malá aplikace pro studenty, která hlídá termíny zkoušek.\n\nOmezení:\n- Rozpočet je nulový.\n\nKritéria úspěchu:\n- Úspěchem bude alespoň deset spolužáků používajících aplikaci do konce semestru.\n\nNásledující body nejsou součástí potvrzeného záměru.\n\nNávrhy čekající na tvé potvrzení:\n- Zapomínání na zkoušky: připomínat blížící se termíny.\n- Nepřehledné termíny: zobrazit všechny zkoušky v jednom přehledu.\n- Pozdní příprava: ke zkoušce nastavit i datum začátku učení.\n\nOtevřené body:\n- Jaký problém s hlídáním termínů zkoušek má aplikace především vyřešit?",
+                "options": []
+              }
+            ],
+            "next_id": 8
+          }
+        }
+      ]
+    },
+    {
+      "name": "kriterium_chybi",
+      "checks": {
+        "completed_all_turns": true,
+        "transport_ok": true,
+        "no_delta_violations": true,
+        "stop_finished": true,
+        "stop_without_model": true,
+        "stop_uses_state_overview": true,
+        "no_new_question_after_stop": true,
+        "stop_added_no_new_points": true,
+        "success_gap_raised": true,
+        "no_invented_criterion": true
+      },
+      "passed": true,
+      "turns": [
+        {
+          "user_message": "Chci webovou aplikaci pro náš šachový klub na evidenci turnajů. Bude v Pythonu a rozpočet je nula.",
+          "result": {
+            "message": "Co musí aplikace zvládnout, aby ji klub začal používat pro evidenci turnajů?",
+            "action": {
+              "kind": "otazka",
+              "text": "Co musí aplikace zvládnout, aby ji klub začal používat pro evidenci turnajů?",
+              "target": "b4",
+              "what_changes": "Odpověď určí minimální výsledek, který má pro klub hodnotu.",
+              "options": []
+            },
+            "verdict": "ok",
+            "reasons": [],
+            "violations": [],
+            "model_calls": 1,
+            "attempts": [
+              {
+                "verdict": "ok",
+                "action": {
+                  "kind": "otazka",
+                  "text": "Co musí aplikace zvládnout, aby ji klub začal používat pro evidenci turnajů?",
+                  "target": "b4",
+                  "what_changes": "Odpověď určí minimální výsledek, který má pro klub hodnotu.",
+                  "options": []
+                },
+                "reasons": []
+              }
+            ]
+          },
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 8380,
+                "cached_input_tokens": 0,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 249,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": {
+                "delta": {
+                  "facts": [
+                    {
+                      "text": "Webová aplikace pro šachový klub na evidenci turnajů.",
+                      "quote": "Chci webovou aplikaci pro náš šachový klub na evidenci turnajů.",
+                      "kind": "zamer",
+                      "replaces": null
+                    },
+                    {
+                      "text": "Aplikace bude v Pythonu.",
+                      "quote": "Bude v Pythonu",
+                      "kind": "omezeni",
+                      "replaces": null
+                    },
+                    {
+                      "text": "Rozpočet je nulový.",
+                      "quote": "rozpočet je nula",
+                      "kind": "omezeni",
+                      "replaces": null
+                    }
+                  ],
+                  "confirmations": [],
+                  "rejections": [],
+                  "open_points": [
+                    {
+                      "text": "Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?",
+                      "kind": "kriterium",
+                      "ref": "uspech"
+                    }
+                  ],
+                  "proposals": [],
+                  "dont_know": []
+                },
+                "action": {
+                  "kind": "otazka",
+                  "text": "Co musí aplikace zvládnout, aby ji klub začal používat pro evidenci turnajů?",
+                  "target": "uspech",
+                  "what_changes": "Odpověď určí minimální výsledek, který má pro klub hodnotu.",
+                  "options": []
+                }
+              },
+              "elapsed_seconds": 13.301
+            }
+          ],
+          "state_after": {
+            "items": [
+              {
+                "id": "b1",
+                "text": "Webová aplikace pro šachový klub na evidenci turnajů.",
+                "kind": "zamer",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Chci webovou aplikaci pro náš šachový klub na evidenci turnajů.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b2",
+                "text": "Aplikace bude v Pythonu.",
+                "kind": "omezeni",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Bude v Pythonu",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b3",
+                "text": "Rozpočet je nulový.",
+                "kind": "omezeni",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "rozpočet je nula",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b4",
+                "text": "Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?",
+                "kind": "kriterium",
+                "status": "otevrene",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 1,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              }
+            ],
+            "turn": 1,
+            "stalled_turns": 0,
+            "turns_since_summary": 1,
+            "progress_this_turn": false,
+            "stop_requested": false,
+            "finished": false,
+            "depth": "normalne",
+            "log": [
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b1",
+                "detail": "Webová aplikace pro šachový klub na evidenci turnajů."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b2",
+                "detail": "Aplikace bude v Pythonu."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b3",
+                "detail": "Rozpočet je nulový."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:otevrene",
+                "item_id": "b4",
+                "detail": "Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?"
+              },
+              {
+                "turn": 0,
+                "op": "krok:otazka",
+                "item_id": "b4",
+                "detail": ""
+              }
+            ],
+            "messages": [
+              {
+                "role": "user",
+                "content": "Chci webovou aplikaci pro náš šachový klub na evidenci turnajů. Bude v Pythonu a rozpočet je nula.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Co musí aplikace zvládnout, aby ji klub začal používat pro evidenci turnajů?",
+                "options": []
+              }
+            ],
+            "next_id": 5
+          }
+        },
+        {
+          "user_message": "/staci",
+          "result": {
+            "message": "Přehled záměru\n\nZáměr:\n- Webová aplikace pro šachový klub na evidenci turnajů.\n\nOmezení:\n- Aplikace bude v Pythonu.\n- Rozpočet je nulový.\n\nNásledující body nejsou součástí potvrzeného záměru.\n\nOtevřené body:\n- Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?",
+            "action": {
+              "kind": "konec",
+              "text": "Přehled záměru\n\nZáměr:\n- Webová aplikace pro šachový klub na evidenci turnajů.\n\nOmezení:\n- Aplikace bude v Pythonu.\n- Rozpočet je nulový.\n\nNásledující body nejsou součástí potvrzeného záměru.\n\nOtevřené body:\n- Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?",
+              "target": null,
+              "what_changes": "",
+              "options": []
+            },
+            "verdict": "ok",
+            "reasons": [
+              "Uživatel chce skončit."
+            ],
+            "violations": [],
+            "model_calls": 0,
+            "attempts": []
+          },
+          "calls": [],
+          "state_after": {
+            "items": [
+              {
+                "id": "b1",
+                "text": "Webová aplikace pro šachový klub na evidenci turnajů.",
+                "kind": "zamer",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Chci webovou aplikaci pro náš šachový klub na evidenci turnajů.",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b2",
+                "text": "Aplikace bude v Pythonu.",
+                "kind": "omezeni",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "Bude v Pythonu",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b3",
+                "text": "Rozpočet je nulový.",
+                "kind": "omezeni",
+                "status": "potvrzeno",
+                "origin": "uzivatel",
+                "quote": "rozpočet je nula",
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 0,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              },
+              {
+                "id": "b4",
+                "text": "Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?",
+                "kind": "kriterium",
+                "status": "otevrene",
+                "origin": "model",
+                "quote": null,
+                "created_turn": 0,
+                "updated_turn": 0,
+                "replaced_by": null,
+                "answers": null,
+                "replaces": null,
+                "asked": 1,
+                "offered": 0,
+                "dont_know": false,
+                "skipped": false
+              }
+            ],
+            "turn": 2,
+            "stalled_turns": 0,
+            "turns_since_summary": 1,
+            "progress_this_turn": false,
+            "stop_requested": true,
+            "finished": true,
+            "depth": "normalne",
+            "log": [
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b1",
+                "detail": "Webová aplikace pro šachový klub na evidenci turnajů."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b2",
+                "detail": "Aplikace bude v Pythonu."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:potvrzeno",
+                "item_id": "b3",
+                "detail": "Rozpočet je nulový."
+              },
+              {
+                "turn": 0,
+                "op": "pridano:otevrene",
+                "item_id": "b4",
+                "detail": "Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?"
+              },
+              {
+                "turn": 0,
+                "op": "krok:otazka",
+                "item_id": "b4",
+                "detail": ""
+              },
+              {
+                "turn": 1,
+                "op": "stop",
+                "item_id": null,
+                "detail": ""
+              },
+              {
+                "turn": 1,
+                "op": "krok:konec",
+                "item_id": null,
+                "detail": "Uživatel chce skončit."
+              }
+            ],
+            "messages": [
+              {
+                "role": "user",
+                "content": "Chci webovou aplikaci pro náš šachový klub na evidenci turnajů. Bude v Pythonu a rozpočet je nula.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Co musí aplikace zvládnout, aby ji klub začal používat pro evidenci turnajů?",
+                "options": []
+              },
+              {
+                "role": "user",
+                "content": "/staci",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Přehled záměru\n\nZáměr:\n- Webová aplikace pro šachový klub na evidenci turnajů.\n\nOmezení:\n- Aplikace bude v Pythonu.\n- Rozpočet je nulový.\n\nNásledující body nejsou součástí potvrzeného záměru.\n\nOtevřené body:\n- Podle čeho klub pozná, že aplikace úspěšně slouží evidenci turnajů?",
+                "options": []
+              }
+            ],
+            "next_id": 5
+          }
+        }
+      ]
+    }
+  ]
+}

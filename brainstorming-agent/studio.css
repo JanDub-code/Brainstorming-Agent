@@ -1,0 +1,99 @@
+/* Vizuální vrstva pro navigaci a pracovní plochu. Barva textu dále vychází z motivu Streamlitu. */
+[data-testid="stHeader"] { border-bottom: 1px solid var(--line) }
+nav[aria-label="App pages"] a { font-weight: 550; border-radius: 9px; padding: .5rem .75rem }
+nav[aria-label="App pages"] a[aria-current="page"] {
+  background: color-mix(in srgb, #8779ff 17%, transparent);
+  box-shadow: inset 0 -2px #9185fc;
+}
+[data-testid="stMain"] .block-container { padding-bottom: 2rem }
+[data-testid="stMain"] h1 {
+  font-size: clamp(1.45rem, 2.25vw, 2rem) !important;
+  letter-spacing: -.035em;
+}
+[data-testid="stMain"] h1::before {
+  width: 1.65rem; height: 1.65rem; margin-right: .1rem;
+  background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M6 14H11C17 14 12 5 22 5M11 14C17 14 12 23 22 23' stroke='%238e7dfb' stroke-width='2.6' fill='none'/%3E%3Ccircle cx='6' cy='14' r='5' fill='%238e7dfb'/%3E%3Ccircle cx='22' cy='5' r='4.4' fill='%234bc6af'/%3E%3Ccircle cx='22' cy='23' r='4.4' fill='%23f4b770'/%3E%3C/svg%3E");
+  box-shadow: none;
+}
+[data-testid="stMain"] h4 {
+  font-size: .94rem !important; color: inherit; letter-spacing: -.01em;
+  text-transform: none; padding-top: .5rem !important;
+}
+[data-testid="stMain"] .st-key-empty-state {
+  padding: 1rem 1.15rem; border: 1px solid var(--line);
+  background: color-mix(in srgb, #887aff 4%, transparent);
+  gap: .65rem;
+}
+.st-key-empty-state [data-testid="stImage"] {
+  border-radius: 12px;
+  background: radial-gradient(circle, #354058 1px, transparent 1.3px) center / 18px 18px, #111621;
+  padding: .25rem .4rem;
+}
+.st-key-empty-state img { display: block; max-height: 100px; object-fit: contain }
+.st-key-empty-state h3 { letter-spacing: -.035em; font-size: 1.55rem !important; padding-bottom: 0 }
+.st-key-empty-state [class*="st-key-starter_"] button {
+  min-height: 2.8rem; height: auto; padding: .65rem .8rem !important; gap: .75rem;
+  background: color-mix(in srgb, currentColor 3%, transparent); align-items: center;
+}
+.st-key-empty-state [class*="st-key-starter_"] button:hover { background: #8272fb14 }
+.st-key-empty-state [class*="st-key-starter_"] button p { font-size: .95rem }
+[data-testid="stMain"] [data-testid="stChatInput"] {
+  border-radius: 14px; border: 1px solid color-mix(in srgb, #9582ff 42%, transparent);
+}
+[data-testid="stMain"] [data-testid="stChatInput"]:focus-within { border-color: #9c8bff }
+[data-testid="stMain"] [data-testid="stTab"] { padding-inline: .5rem !important }
+[data-testid="stSidebar"] { border-right: 1px solid var(--line) }
+[data-testid="stSidebar"] h3 { font-size: 1.12rem !important }
+@media (min-width: 900px) {
+  [data-testid="stMain"] .block-container { padding-inline: clamp(2rem,4vw,4.5rem) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .st-key-empty-state [class*="st-key-starter_"] button { transition: none; transform: none !important }
+}
+
+/* Rozcestník používá stejné barvy jako obě cesty v porovnání. */
+.st-key-route-switch {
+  border-block: 1px solid var(--line);
+  padding: .8rem 1rem .75rem 5.6rem;
+  background-color: color-mix(in srgb, #8779ff 6%, transparent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 82 66'%3E%3Cg fill='none' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M8 33H24' stroke='%23939eb4'/%3E%3Cpath d='M24 33C43 33 37 10 54 10H70' stroke='%2350caae'/%3E%3Cpath d='M24 33C43 33 37 56 54 56H70' stroke='%23a697ff'/%3E%3C/g%3E%3Ccircle cx='24' cy='33' r='6' fill='%236956e2' stroke='%23dbd4ff' stroke-width='2'/%3E%3Ccircle cx='70' cy='10' r='6' fill='%2350caae'/%3E%3Ccircle cx='70' cy='56' r='6' fill='%23a697ff'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: .7rem center;
+  background-size: 4.2rem;
+  gap: .35rem;
+}
+.st-key-route-switch button[role="radio"] { min-height: 2rem }
+.st-key-route-switch button[role="radio"]:first-of-type[aria-checked="true"] { background: #117960 !important }
+.st-key-route-marker { display: flex; align-items: center; padding: .2em 0; border-top: 2px dashed #9484fa88 }
+.st-key-route-marker p { font-weight: 600; color: color-mix(in srgb, #947eff 65%, currentColor) }
+.st-key-route-side-True, .st-key-route-side-False {
+  padding: .8rem 1rem; border-top: 3px solid #50caae;
+  background: color-mix(in srgb, #50caae 6%, transparent); border-radius: 0 0 10px 10px;
+}
+.st-key-route-side-True { border-color: #a697ff; background: color-mix(in srgb, #a697ff 6%, transparent) }
+[class*="st-key-chat_fork_"] button, [class*="st-key-inspect_"] button {
+  min-height: 1.65rem; padding: .12rem .55rem !important;
+  color: inherit; background: transparent; border: 1px solid var(--line);
+}
+[class*="st-key-chat_fork_"] button p, [class*="st-key-inspect_"] button p { font-size: .82rem }
+[class*="st-key-inspect_"] button:hover { background:#68e7bc18; border-color:#68e7bc88 }
+.st-key-demo_fork button, [class*="st-key-chat_fork_"] button:hover {
+  background: #887aff18; border-color: #887aff88;
+}
+@media (max-width: 700px) {
+  .st-key-route-switch { padding: .75rem; background-image: none }
+}
+
+/* Každý experiment má vlastní indikátor. Text a ikony fungují i bez barev. */
+.st-key-lab-console {
+  border-radius: 17px; padding: 1.1rem 1.35rem; color:#e7f2fe;
+  background: radial-gradient(#284056 1px, transparent 1px) center / 17px 17px, #091726;
+  border: 1px solid #264059; gap:.7rem;
+}
+.st-key-lab-console [class*="st-key-probe-"] button {
+  background:#12283c; color:#edf5fd; border:1px solid #38536c;
+  justify-content:flex-start; min-height:3rem; padding:.7rem 1rem; gap:.75rem;
+}
+.st-key-lab-console [class*="st-key-probe-ok"] button {color:#81ebc5; border-color:#368276}
+.st-key-lab-console [class*="st-key-probe-failed"] button {color:#ffb6a4; border-color:#b65247}
+.st-key-lab-console [class*="st-key-probe-"] button:hover {border-color:#b8adff; background:#212f4d}

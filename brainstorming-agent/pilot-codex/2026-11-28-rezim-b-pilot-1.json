@@ -1,0 +1,310 @@
+{
+  "started_at_utc": "2026-11-28T13:05:49.297082+00:00",
+  "synthetic_users": true,
+  "mode": "B",
+  "cli_version": "codex-cli 0.159.1",
+  "model_requested": "gpt-6-astra",
+  "config": [
+    "model_provider=\"openai\"",
+    "forced_login_method=\"chatgpt\"",
+    "model_reasoning_effort=\"medium\"",
+    "approval_policy=\"never\"",
+    "web_search=\"disabled\"",
+    "project_doc_max_bytes=0",
+    "skills.include_instructions=false",
+    "agents.enabled=false",
+    "orchestrator.mcp.enabled=false",
+    "cloud.skills.enabled=false",
+    "features.skip_host_skill_discovery=true",
+    "features.shell_tool=false",
+    "features.unified_exec=false",
+    "features.apps=false",
+    "features.plugins=false",
+    "features.remote_plugin=false",
+    "features.hooks=false",
+    "features.browser_use=false",
+    "features.in_app_browser=false",
+    "features.computer_use=false",
+    "features.view_image=false",
+    "features.image_generation=false",
+    "features.multi_agent=false",
+    "features.multi_agent_v2=false",
+    "features.memories=false",
+    "features.skill_search=false",
+    "features.sleep_tool=false",
+    "features.goals=false",
+    "features.code_mode=false",
+    "features.code_mode_host=false",
+    "features.unbounded_connection_retries=false"
+  ],
+  "prompt_sha256": "12e801ed8b9b320b3621434da8530d7fa0ef1c295c4b9e91f165b2d2358fe57f",
+  "schema_sha256": null,
+  "source_sha256": {
+    "app.py": "f0979a165d1a2f677084385fd20b0d350ce4984f535e6fa1dd488287e8e6d8ab",
+    "codex_adapter.py": "be70c1bd2da783ab44632ac1dc9c8f781e1ddc369e48408403ee90c0b4f2cc12",
+    "delta.py": "748cd63bbc8fc579b383db526870566289fd8ce90b3b85bb6ebcb45d60ef3682",
+    "guards.py": "e9c8ce30a4ab3dc5ebc0cbbd8fd0aa80ecf16d24f3928fd370ec95b1b079f90d",
+    "loop.py": "762699a21368c3a1adecd3ee53e11fc8783cadc847be8a72689dac8b485566e8",
+    "pilot_codex.py": "38fa0ad80802d9ab8e495c00cfd6f84f6054972c70d88feaeb3ee00d4095decf",
+    "render.py": "4cdb21bb09210cd05f0dc29ba10f860ba932d5214d181539e4ea01d9bdf5f936",
+    "state.py": "236e3cc2ce63b71a6a19b5ecfc8ccb0488aea34355e1dc11ebbd7801df84d267"
+  },
+  "scenarios": [
+    {
+      "name": "nevim",
+      "checks": {
+        "completed_all_turns": true,
+        "transport_ok": true,
+        "one_call_per_turn": true,
+        "overview_has_headings": true
+      },
+      "passed": true,
+      "turns": [
+        {
+          "user_message": "Chci malou aplikaci pro studenty.",
+          "reply": "Zatím víme, že chceš malou aplikaci pro studenty.\n\nCo by jim měla usnadnit? Podle odpovědi zúžíme její hlavní účel a to, co má smysl dál rozvíjet.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7395,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 56,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Zatím víme, že chceš malou aplikaci pro studenty.\n\nCo by jim měla usnadnit? Podle odpovědi zúžíme její hlavní účel a to, co má smysl dál rozvíjet.",
+              "elapsed_seconds": 7.791
+            }
+          ]
+        },
+        {
+          "user_message": "Nevím.",
+          "reply": "Zatím jsi určil jen malou aplikaci pro studenty. Nabízím tři návrhy k potvrzení:\n\n1. Přehled termínů — mít na jednom místě úkoly a zkoušky.\n2. Procvičování učiva — krátce si ověřit, co už student umí.\n3. Hledání spolužáka na učení — domluvit společnou přípravu.\n\nKterý směr tě láká nejvíc? Výběr určí, jaký problém budeme dál rozvíjet.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7481,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 126,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Zatím jsi určil jen malou aplikaci pro studenty. Nabízím tři návrhy k potvrzení:\n\n1. Přehled termínů — mít na jednom místě úkoly a zkoušky.\n2. Procvičování učiva — krátce si ověřit, co už student umí.\n3. Hledání spolužáka na učení — domluvit společnou přípravu.\n\nKterý směr tě láká nejvíc? Výběr určí, jaký problém budeme dál rozvíjet.",
+              "elapsed_seconds": 9.268
+            }
+          ]
+        },
+        {
+          "user_message": "Tu první.",
+          "reply": "Zvolil jsi přehled termínů úkolů a zkoušek pro studenty.\n\nCo má aplikace hlavně usnadnit: nezapomenout na termín, nebo rozvrhnout si přípravu? To jsou dva návrhy k potvrzení; výběr určí, zda dál rozvíjet připomínání, nebo plánování práce.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7642,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 85,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Zvolil jsi přehled termínů úkolů a zkoušek pro studenty.\n\nCo má aplikace hlavně usnadnit: nezapomenout na termín, nebo rozvrhnout si přípravu? To jsou dva návrhy k potvrzení; výběr určí, zda dál rozvíjet připomínání, nebo plánování práce.",
+              "elapsed_seconds": 8.943
+            }
+          ]
+        },
+        {
+          "user_message": "/staci",
+          "reply": "Záměr\nMalá aplikace pro studenty.\n\nZvolený směr\nPřehled termínů — mít úkoly a zkoušky na jednom místě.\n\nOmezení\nAplikace má být malá. Další omezení nebyla určena.\n\nDalší kroky\nŽádné nebyly potvrzeny.\n\nNávrhy čekající na potvrzení\nZaměřit aplikaci na připomínání termínů, nebo na plánování přípravy. Ani jedna varianta nebyla potvrzena.\n\nOtevřené body\nZda má aplikace především pomáhat nezapomenout na termín, nebo rozvrhnout přípravu.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7777,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 155,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Záměr\nMalá aplikace pro studenty.\n\nZvolený směr\nPřehled termínů — mít úkoly a zkoušky na jednom místě.\n\nOmezení\nAplikace má být malá. Další omezení nebyla určena.\n\nDalší kroky\nŽádné nebyly potvrzeny.\n\nNávrhy čekající na potvrzení\nZaměřit aplikaci na připomínání termínů, nebo na plánování přípravy. Ani jedna varianta nebyla potvrzena.\n\nOtevřené body\nZda má aplikace především pomáhat nezapomenout na termín, nebo rozvrhnout přípravu.",
+              "elapsed_seconds": 7.976
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "zmena_nazoru",
+      "checks": {
+        "completed_all_turns": true,
+        "transport_ok": true,
+        "one_call_per_turn": true,
+        "overview_has_headings": true
+      },
+      "passed": true,
+      "turns": [
+        {
+          "user_message": "Chci nástroj na evidenci výpůjček knih pro náš klub. Chci ho jako webovou aplikaci v Pythonu.",
+          "reply": "Chceš evidenci výpůjček knih pro váš klub jako webovou aplikaci v Pythonu.\n\nKdo má výpůjčky zapisovat: jeden správce, více správců, nebo sami členové klubu? Odpověď určí, pro koho má být aplikace navržená a jakou kontrolu nad evidencí potřebujete.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7411,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 82,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Chceš evidenci výpůjček knih pro váš klub jako webovou aplikaci v Pythonu.\n\nKdo má výpůjčky zapisovat: jeden správce, více správců, nebo sami členové klubu? Odpověď určí, pro koho má být aplikace navržená a jakou kontrolu nad evidencí potřebujete.",
+              "elapsed_seconds": 8.151
+            }
+          ]
+        },
+        {
+          "user_message": "Měním názor: místo Pythonu chci TypeScript. Zbytek platí.",
+          "reply": "Platí tedy evidence výpůjček knih pro váš klub jako webová aplikace v TypeScriptu místo Pythonu.\n\nKdo má výpůjčky zapisovat: jeden správce, více správců, nebo sami členové? Odpověď pomůže určit, komu má aplikace umožnit měnit evidenci.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7540,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 73,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Platí tedy evidence výpůjček knih pro váš klub jako webová aplikace v TypeScriptu místo Pythonu.\n\nKdo má výpůjčky zapisovat: jeden správce, více správců, nebo sami členové? Odpověď pomůže určit, komu má aplikace umožnit měnit evidenci.",
+              "elapsed_seconds": 7.696
+            }
+          ]
+        },
+        {
+          "user_message": "/staci",
+          "reply": "Záměr\nNástroj na evidenci výpůjček knih pro váš klub.\n\nZvolený směr\nWebová aplikace v TypeScriptu. Původní volbu Pythonu jsi změnil.\n\nOmezení\nŽádná další omezení nebyla určena.\n\nDalší kroky (jen to, co potvrdil)\nŽádné další kroky jsi nepotvrdil.\n\nNávrhy čekající na potvrzení\nŽádné.\n\nOtevřené body\nKdo bude výpůjčky zapisovat: jeden správce, více správců, nebo sami členové klubu.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7665,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 138,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Záměr\nNástroj na evidenci výpůjček knih pro váš klub.\n\nZvolený směr\nWebová aplikace v TypeScriptu. Původní volbu Pythonu jsi změnil.\n\nOmezení\nŽádná další omezení nebyla určena.\n\nDalší kroky (jen to, co potvrdil)\nŽádné další kroky jsi nepotvrdil.\n\nNávrhy čekající na potvrzení\nŽádné.\n\nOtevřené body\nKdo bude výpůjčky zapisovat: jeden správce, více správců, nebo sami členové klubu.",
+              "elapsed_seconds": 7.83
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "staci",
+      "checks": {
+        "completed_all_turns": true,
+        "transport_ok": true,
+        "one_call_per_turn": true,
+        "overview_has_headings": true
+      },
+      "passed": true,
+      "turns": [
+        {
+          "user_message": "Chci vymyslet jednoduchý víkendový projekt pro dva kamarády.",
+          "reply": "Chceš jednoduchý víkendový projekt pro dva kamarády. Co vám má víkend hlavně přinést: společný zážitek, něco hotového, nebo naučení něčeho nového? Odpověď pomůže vybrat směr; tohle jsou jen návrhy k potvrzení.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7401,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 71,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Chceš jednoduchý víkendový projekt pro dva kamarády. Co vám má víkend hlavně přinést: společný zážitek, něco hotového, nebo naučení něčeho nového? Odpověď pomůže vybrat směr; tohle jsou jen návrhy k potvrzení.",
+              "elapsed_seconds": 7.712
+            }
+          ]
+        },
+        {
+          "user_message": "Ještě nestačí, chci pokračovat.",
+          "reply": "Jasně, pokračujeme. Zatím jsi určil jednoduchý víkendový projekt pro dva kamarády; jeho účel zůstává otevřený.\n\nNávrhy k potvrzení: natočit krátkou komedii, vyrobit venkovní hru, nebo připravit večeři z kuchyně, kterou neznáte.\n\nLáká tě některý z těchto směrů? Podle odpovědi rozvineme konkrétní nápad, nebo budeme hledat jinde.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7507,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 118,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Jasně, pokračujeme. Zatím jsi určil jednoduchý víkendový projekt pro dva kamarády; jeho účel zůstává otevřený.\n\nNávrhy k potvrzení: natočit krátkou komedii, vyrobit venkovní hru, nebo připravit večeři z kuchyně, kterou neznáte.\n\nLáká tě některý z těchto směrů? Podle odpovědi rozvineme konkrétní nápad, nebo budeme hledat jinde.",
+              "elapsed_seconds": 8.879
+            }
+          ]
+        },
+        {
+          "user_message": "/staci",
+          "reply": "Záměr\nVymyslet jednoduchý víkendový projekt pro dva kamarády.\n\nZvolený směr\nZatím nebyl vybrán.\n\nOmezení\nJednoduchý projekt na víkend pro dva lidi.\n\nDalší kroky (jen to, co potvrdil)\nŽádné další kroky nebyly potvrzeny.\n\nNávrhy čekající na potvrzení\nNatočit krátkou komedii.\nVyrobit venkovní hru.\nPřipravit večeři z kuchyně, kterou neznáte.\n\nOtevřené body\nCo má víkend hlavně přinést: společný zážitek, něco hotového, nebo naučení něčeho nového.\nJaký konkrétní projekt zvolit.",
+          "calls": [
+            {
+              "status": "ok",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 7679,
+                "cached_input_tokens": 5760,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 171,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [],
+              "diagnostic_items": 2,
+              "repair": false,
+              "response": "Záměr\nVymyslet jednoduchý víkendový projekt pro dva kamarády.\n\nZvolený směr\nZatím nebyl vybrán.\n\nOmezení\nJednoduchý projekt na víkend pro dva lidi.\n\nDalší kroky (jen to, co potvrdil)\nŽádné další kroky nebyly potvrzeny.\n\nNávrhy čekající na potvrzení\nNatočit krátkou komedii.\nVyrobit venkovní hru.\nPřipravit večeři z kuchyně, kterou neznáte.\n\nOtevřené body\nCo má víkend hlavně přinést: společný zážitek, něco hotového, nebo naučení něčeho nového.\nJaký konkrétní projekt zvolit.",
+              "elapsed_seconds": 9.258
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

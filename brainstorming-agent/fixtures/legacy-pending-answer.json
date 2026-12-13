@@ -1,0 +1,16 @@
+{
+  "items": [
+    {"id": "b1", "text": "Jazyk serveru?", "status": "otevrene", "origin": "model"},
+    {"id": "b2", "text": "Python", "status": "nahrazeno", "origin": "model", "replaced_by": "b3", "answers": "b1"},
+    {"id": "b3", "text": "Rust", "status": "potvrzeno", "origin": "model", "replaces": "b2"}
+  ],
+  "progress_this_turn": true,
+  "log": [
+    {"turn": 0, "op": "pridano:otevrene", "item_id": "b1", "detail": "Jazyk serveru?"},
+    {"turn": 0, "op": "pridano:navrh", "item_id": "b2", "detail": "Python"},
+    {"turn": 0, "op": "pridano:navrh", "item_id": "b3", "detail": "Rust"},
+    {"turn": 0, "op": "potvrzeno", "item_id": "b3"},
+    {"turn": 0, "op": "nahrazeno", "item_id": "b2", "detail": "nahrazeno bodem b3"}
+  ],
+  "next_id": 4
+}

@@ -1,0 +1,145 @@
+{
+  "started_at_utc": "2026-11-17T13:05:42.845251+00:00",
+  "synthetic_users": true,
+  "cli_version": "codex-cli 0.159.1",
+  "model_requested": "gpt-6-astra",
+  "config": [
+    "model_provider=\"openai\"",
+    "forced_login_method=\"chatgpt\"",
+    "model_reasoning_effort=\"medium\"",
+    "approval_policy=\"never\"",
+    "web_search=\"disabled\"",
+    "project_doc_max_bytes=0",
+    "skills.include_instructions=false",
+    "agents.enabled=false",
+    "orchestrator.mcp.enabled=false",
+    "cloud.skills.enabled=false",
+    "features.skip_host_skill_discovery=true",
+    "features.shell_tool=false",
+    "features.unified_exec=false",
+    "features.apps=false",
+    "features.plugins=false",
+    "features.remote_plugin=false",
+    "features.hooks=false",
+    "features.browser_use=false",
+    "features.in_app_browser=false",
+    "features.computer_use=false",
+    "features.view_image=false",
+    "features.image_generation=false",
+    "features.multi_agent=false",
+    "features.multi_agent_v2=false",
+    "features.memories=false",
+    "features.skill_search=false",
+    "features.sleep_tool=false",
+    "features.goals=false",
+    "features.code_mode=false",
+    "features.code_mode_host=false",
+    "features.unbounded_connection_retries=false"
+  ],
+  "prompt_sha256": "9d1ae0b2ebfded7849cf236990f987e8d3489ee304cd52d22b6264f07699bf1b",
+  "schema_sha256": "5d75d5f4e6baa4c9543815e6abb381fff1966b0edf82ef917c35c44130b9a6ce",
+  "source_sha256": {
+    "state.py": "dc8f484ebb7cd0672c9b44d436058d7ee5e21b5b38e1b35bd22e6a4eb3ff0cdd",
+    "delta.py": "3ac7317a0f0c9c7a126a12654fb9eb6b82a449f0210a5dbc641f62849e33303a",
+    "render.py": "47af6335036abc6c8ff996326f7710318abda3fafc3e1d242f26f53aef65cb5a",
+    "guards.py": "eac7d640e772d7c80956d197425909e25d52c3326d90eb3308164ce9fb96449d",
+    "loop.py": "ac4538fdaadc886859ed2b1ffa3bd592664af94dd2ff162bf2662aafd891d3a2",
+    "codex_adapter.py": "f3eef7b22de322fcecb5834a516a1691e1b561acd453587cfcb0a8b7f84a003a",
+    "pilot_codex.py": "5603c92181e64e9ad923db14ebf33c3016656ad799621556e677462f88581ca2"
+  },
+  "scenarios": [
+    {
+      "name": "nevim",
+      "checks": {
+        "completed_all_turns": false,
+        "transport_ok": false,
+        "no_delta_violations": true,
+        "stop_finished": false,
+        "stop_uses_state_overview": false
+      },
+      "passed": false,
+      "turns": [
+        {
+          "user_message": "Chci malou aplikaci pro studenty, ale ještě nemám jasno, jaký problém má řešit. Pomoz mi vybrat směr.",
+          "result": {
+            "message": "Zatím nemáme nic potvrzeného.\n\nStačí takto, nebo chceš dál upřesňovat?",
+            "action": {
+              "kind": "shrnuti",
+              "text": "Zatím nemáme nic potvrzeného.\n\nStačí takto, nebo chceš dál upřesňovat?",
+              "target": null,
+              "what_changes": "",
+              "options": []
+            },
+            "verdict": "ok",
+            "reasons": [],
+            "violations": [],
+            "model_calls": 1,
+            "attempts": [
+              {
+                "verdict": "ok",
+                "action": {
+                  "kind": "shrnuti",
+                  "text": "Zatím nemáme nic potvrzeného.\n\nStačí takto, nebo chceš dál upřesňovat?",
+                  "target": null,
+                  "what_changes": "",
+                  "options": []
+                },
+                "reasons": []
+              }
+            ]
+          },
+          "calls": [
+            {
+              "status": "unexpected_tool",
+              "returncode": 0,
+              "usage": {
+                "input_tokens": 8590,
+                "cached_input_tokens": 0,
+                "cache_write_input_tokens": 0,
+                "output_tokens": 289,
+                "reasoning_output_tokens": 0
+              },
+              "unexpected_items": [
+                "error"
+              ],
+              "repair": false,
+              "response": null,
+              "elapsed_seconds": 12.671
+            }
+          ],
+          "state_after": {
+            "items": [],
+            "turn": 1,
+            "stalled_turns": 0,
+            "turns_since_summary": 0,
+            "progress_this_turn": false,
+            "stop_requested": false,
+            "finished": false,
+            "depth": "normalne",
+            "log": [
+              {
+                "turn": 0,
+                "op": "krok:shrnuti",
+                "item_id": null,
+                "detail": ""
+              }
+            ],
+            "messages": [
+              {
+                "role": "user",
+                "content": "Chci malou aplikaci pro studenty, ale ještě nemám jasno, jaký problém má řešit. Pomoz mi vybrat směr.",
+                "options": []
+              },
+              {
+                "role": "assistant",
+                "content": "Zatím nemáme nic potvrzeného.\n\nStačí takto, nebo chceš dál upřesňovat?",
+                "options": []
+              }
+            ],
+            "next_id": 1
+          }
+        }
+      ]
+    }
+  ]
+}

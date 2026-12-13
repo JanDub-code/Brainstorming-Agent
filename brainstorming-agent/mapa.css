@@ -1,0 +1,110 @@
+* { box-sizing: border-box }
+.board {
+  --bg: #111621;
+  --bar: #191f2c;
+  --line: #303949;
+  --muted: #aab5cb;
+  background: var(--bg);
+  color: #f3f5ff;
+  color-scheme: dark;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  font: 15px/1.4 "Segoe UI", system-ui, sans-serif;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+}
+.board:is(:fullscreen, [popover]) {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  inset: 0;
+  margin: 0;
+  border-radius: 0;
+  overflow: auto;
+  font-size: clamp(15px, 1.15vw, 23px);
+}
+header, footer, .tools, #steps, .zoom, #legend, .links, button, label {
+  display: flex;
+  align-items: center;
+  gap: .55em;
+}
+header, footer { justify-content: space-between; padding: .8em 1.25em; flex-wrap: wrap }
+header { background: var(--bar); border-bottom: 1px solid var(--line) }
+#steps { overflow-x: auto; scrollbar-width: thin; flex: 1; min-width: 10em; padding: 3px }
+button, label { font: inherit; font-size: .9em; cursor: pointer; white-space: nowrap }
+label { margin-right: .55em; gap: .3em }
+input { accent-color: #9c8bff; width: 1.1em; height: 1.1em }
+button {
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: .5em .85em;
+  color: inherit;
+  font-weight: 550;
+  justify-content: center;
+}
+button svg { width: 1.18em; height: 1.18em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round }
+button:hover { background: #30394f }
+button:focus-visible, input:focus-visible { outline: 2px solid #ccc5ff }
+#steps button { border-color: transparent; color: #bcc7de }
+#steps [aria-pressed=true] { background: #6956e2; color: white }
+#steps button + button { position: relative; margin-left: .95em }
+#steps button + button::before { content: ""; height: 1px; width: 1em; background: #56617b; position: absolute; left: -1.3em }
+.canvas {
+  position: relative;
+  height: clamp(345px, 51vh, 715px);
+  background: radial-gradient(circle, #354058 1px, transparent 1.3px) center / 22px 22px;
+}
+:is(:fullscreen, [popover]) .canvas { flex: 1; min-height: 270px }
+#map { width: 100%; height: 100%; touch-action: none; cursor: grab; user-select: none }
+#map:active { cursor: grabbing }
+#list { display: none; overflow: auto; height: 100%; padding: .8em; scrollbar-width: thin }
+.listing #map, .listing .zoom, .listing #source, .listing footer small { display: none }
+.listing #list { display: block }
+#list button {
+  display: block; width: 100%; white-space: normal; text-align: left; overflow-wrap: anywhere;
+  margin-bottom: .45em; background: var(--bar); border-left: 3px solid var(--color);
+}
+#list b { display: block; color: var(--color); margin-bottom: .2em }
+#list button[aria-pressed=true], #list button:hover { border-color: var(--color); background: #222c40 }
+#listToggle[aria-pressed=true] { border-color: #bfafff; background: #39335e }
+#map g[role=button] { cursor: pointer; outline: none }
+#map g[role=button]:is(:hover, :focus-visible) rect { stroke: white; stroke-width: 2.5 }
+.zoom { position: absolute; bottom: .8em; left: 1.1em; gap: 0; background: var(--bar); border: 1px solid var(--line); border-radius: 9px }
+.zoom button { border: none; min-width: 2em; font-size: 1.15em; padding: .3em .45em }
+#fit { font-size: .82em; min-width: 5em; font-variant-numeric: tabular-nums }
+#source { position: absolute; bottom: 1.25em; right: 1.2em; background: var(--bg); pointer-events: none }
+#empty { position: absolute; inset: 45% 0 auto; text-align: center }
+#detail {
+  padding: 1.1em 1.35em;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 1.5em;
+  border-block: 1px solid var(--line);
+  background: var(--bar);
+  overflow-wrap: anywhere;
+  max-height: 30vh;
+  overflow: auto;
+}
+#detail b { display: block; margin-bottom: .35em; font-size: .9em }
+#detail > div + div { border-left: 2px solid var(--color); padding-left: 1.1em }
+.links { flex-wrap: wrap; margin-top: .5em }
+.links button { padding: .25em .6em; background: #242d40; white-space: normal; overflow-wrap: anywhere; max-width: 100% }
+.links button:hover { border-color: var(--color) }
+small { color: var(--muted); font-size: .84em }
+#legend { gap: 1.2em; flex-wrap: wrap }
+#legend span { display: inline-flex; gap: .5em; align-items: center; font-size: .85em }
+#legend span::before { content: ""; width: .65em; height: .65em; background: var(--color); border-radius: 50% }
+@container (max-width: 780px) {
+  header, footer { padding: .7em }
+  #steps { flex-basis: 100% }
+  #detail { grid-template-columns: 1fr; gap: .7em; padding: .85em; max-height: 38vh }
+  .tools { flex-wrap: wrap; font-size: .95em }
+  .tools button { padding: .5em .65em }
+  #legend { gap: .65em }
+  #source { display: none }
+  footer small { display: none }
+}

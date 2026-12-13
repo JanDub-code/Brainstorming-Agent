@@ -1,0 +1,20 @@
+{
+  "items": [
+    {"id": "b1", "text": "Jaké jazyky jsou povolené?", "status": "nahrazeno", "origin": "model", "replaced_by": "b2"},
+    {"id": "b2", "text": "Python", "status": "potvrzeno", "origin": "model", "answers": "b1"},
+    {"id": "b3", "text": "JavaScript", "status": "nahrazeno", "origin": "model", "replaced_by": "b4", "answers": "b1"},
+    {"id": "b4", "text": "TypeScript", "status": "potvrzeno", "origin": "uzivatel", "quote": "TypeScript"}
+  ],
+  "progress_this_turn": true,
+  "log": [
+    {"turn": 0, "op": "pridano:otevrene", "item_id": "b1", "detail": "Jaké jazyky jsou povolené?"},
+    {"turn": 0, "op": "pridano:navrh", "item_id": "b2", "detail": "Python"},
+    {"turn": 0, "op": "pridano:navrh", "item_id": "b3", "detail": "JavaScript"},
+    {"turn": 0, "op": "potvrzeno", "item_id": "b2"},
+    {"turn": 0, "op": "nahrazeno", "item_id": "b1", "detail": "nahrazeno bodem b2"},
+    {"turn": 0, "op": "potvrzeno", "item_id": "b3"},
+    {"turn": 0, "op": "pridano:potvrzeno", "item_id": "b4", "detail": "TypeScript"},
+    {"turn": 0, "op": "nahrazeno", "item_id": "b3", "detail": "nahrazeno bodem b4"}
+  ],
+  "next_id": 5
+}

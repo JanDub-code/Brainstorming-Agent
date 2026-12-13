@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080a14">
+  <title>Brainstorming Agent — The AI suggests. We decide.</title>
+  <meta name="description" content="Watch Nina turn a vague idea into a project brief. A two-minute demo by Jan Dub and René Mrákava.">
+  <meta property="og:title" content="Brainstorming Agent — The AI suggests. We decide.">
+  <meta property="og:description" content="A two-minute demo of a brainstorming assistant that keeps suggestions separate from decisions.">
+  <meta property="og:image" content="https://jandub-code.github.io/Brainstorming-Agent/preview.jpg">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><img src="mark.svg" alt="" width="34" height="26">Brainstorming Agent</h1>
+    <nav aria-label="Project resources">
+      <a href="report.pdf">Report <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/JanDub-code/Brainstorming-Agent">
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 7-5 5 5 5M18 7l5 5-5 5M14.5 4l-5 16"/></svg>
+        GitHub
+      </a>
+    </nav>
+  </header>
+  <main>
+    <div class="stage">
+      <video src="demo.mp4" controls playsinline preload="none" width="1920" height="1080"
+        aria-label="Brainstorming Agent demo. English narration and on-screen captions. Czech interface.">
+        <a href="demo.mp4">Open video</a>
+      </video>
+      <button class="cover" type="button" hidden aria-label="Play Brainstorming Agent demo, two minutes">
+        <img src="orbit.jpg" width="1200" height="1200" alt="">
+        <span class="kicker">Product demo</span>
+        <span class="title">The AI suggests.<br><strong>We decide.</strong></span>
+        <span class="lead">Watch Nina turn a vague app idea into a project brief her team can use.</span>
+        <span class="play">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M4 3.2a1.5 1.5 0 0 1 2.25-1.3l11.5 6.8a1.5 1.5 0 0 1 0 2.6l-11.5 6.8A1.5 1.5 0 0 1 4 16.8Z"/></svg>
+          Watch demo <span>02:00</span>
+        </span>
+      </button>
+    </div>
+    <nav class="chapters" aria-label="Play from chapter" hidden>
+      <button data-start="0"><span>00:00</span>Who agreed?</button>
+      <button data-start="32"><span>00:32</span>Explore options</button>
+      <button data-start="55"><span>00:55</span>Change direction</button>
+      <button data-start="67"><span>01:07</span>Check assumptions</button>
+      <button data-start="87"><span>01:27</span>Share the brief</button>
+      <button data-start="104"><span>01:44</span>Compare results</button>
+    </nav>
+  </main>
+  <footer>
+    <div>
+      <p>Jan Dub <span>&amp;</span> René Mrákava</p>
+      Scripted prototype demo · English narration and captions · Czech interface
+    </div>
+    <nav aria-label="Downloads">
+      <a href="demo.en.srt" download>Captions</a>
+      <a href="demo.mp4" download="Brainstorming-agent-Nina-EN.mp4">Download MP4 <span aria-hidden="true">↓</span></a>
+    </nav>
+  </footer>
+  <script>
+    const video = document.querySelector('video');
+    const cover = document.querySelector('.cover');
+    const chapters = document.querySelector('.chapters');
+    function playAt(seconds) {
+      cover.hidden = true;
+      video.hidden = false;
+      video.currentTime = seconds;
+      video.play().catch(() => video.focus());
+    }
+    function markChapter() {
+      const current = [...chapters.children].filter(b => +b.dataset.start <= video.currentTime).pop();
+      for (const b of chapters.children) {
+        if (b === current) b.setAttribute('aria-current', 'true');
+        else b.removeAttribute('aria-current');
+      }
+    }
+    cover.onclick = () => { playAt(0); video.focus({preventScroll:true}); };
+    for (const b of chapters.children) b.onclick = () => playAt(+b.dataset.start);
+    video.ontimeupdate = markChapter;
+    video.hidden = true;
+    cover.hidden = chapters.hidden = false;
+    markChapter();
+  </script>
+</body>
+</html>

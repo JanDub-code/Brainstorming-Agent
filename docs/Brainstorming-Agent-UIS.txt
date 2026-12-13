@@ -1,0 +1,17 @@
+Brainstorming Agent | The AI suggests. We decide.
+Artificial Intelligence — Semester Project
+
+1. Project team
+Jan Dub and René Mrákava
+
+2. Video presentation (2:00, English narration and captions)
+https://jandub-code.github.io/Brainstorming-Agent/
+
+Direct MP4 link:
+https://jandub-code.github.io/Brainstorming-Agent/demo.mp4
+
+3. Project repository and documentation
+https://github.com/JanDub-code/Brainstorming-Agent
+
+Final report (PDF):
+https://jandub-code.github.io/Brainstorming-Agent/report.pdf

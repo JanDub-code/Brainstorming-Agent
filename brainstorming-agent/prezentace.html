@@ -1,0 +1,28 @@
+<section class="player" aria-label="Přehrávač rozhovoru" tabindex="0">
+  <header>
+    <div><small id="source"></small><strong id="title" aria-live="polite"></strong></div>
+    <button id="full">Celá obrazovka</button>
+  </header>
+  <div id="prompt" hidden></div>
+  <div id="body">
+    <article id="dialogue"></article>
+    <article id="agent" hidden></article>
+    <aside id="events"></aside>
+  </div>
+  <footer>
+    <input id="seek" type="range" min="1" value="1" aria-label="Snímek">
+    <div class="controls">
+      <button id="prev" aria-label="Předchozí snímek">←</button>
+      <button id="play">Přehrát</button>
+      <button id="next" aria-label="Další snímek">→</button>
+      <span id="position"></span>
+      <select id="delay" aria-label="Doba na snímek">
+        <option value="3">3 s / snímek</option>
+        <option value="6" selected>6 s / snímek</option>
+        <option value="10">10 s / snímek</option>
+        <option value="15">15 s / snímek</option>
+      </select>
+    </div>
+    <small id="hint">Mezerník spustí nebo pozastaví přehrávání · Šipky mění snímek</small>
+  </footer>
+</section>

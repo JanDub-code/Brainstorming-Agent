@@ -1,0 +1,173 @@
+1
+00:00:00,120 --> 00:00:02,500
+Brainstorming Agent turns messy chats
+
+2
+00:00:02,500 --> 00:00:04,860
+into clear plans for student teams!
+
+3
+00:00:05,090 --> 00:00:08,180
+I’m Nina.
+I used to copy ideas out of chat.
+
+4
+00:00:08,440 --> 00:00:10,020
+See those reminders?
+
+5
+00:00:10,150 --> 00:00:13,240
+In this Claude summary,
+a suggestion became a core feature.
+
+6
+00:00:13,310 --> 00:00:14,570
+Who said yes?
+
+7
+00:00:15,010 --> 00:00:17,230
+Let’s start with just one sentence.
+
+8
+00:00:17,350 --> 00:00:19,740
+I want a simple app for students.
+
+9
+00:00:19,980 --> 00:00:24,050
+Today’s models can turn
+my own words into structured choices.
+
+10
+00:00:24,250 --> 00:00:26,330
+One question to get me started:
+
+11
+00:00:26,330 --> 00:00:28,760
+What should the app help students do?
+
+12
+00:00:29,100 --> 00:00:31,430
+Honestly? I don’t know yet.
+
+13
+00:00:31,840 --> 00:00:35,800
+Watch this! Instead of asking again,
+it gives me three ideas!
+
+14
+00:00:36,130 --> 00:00:38,120
+Flashcards? I’ll pass.
+
+15
+00:00:38,230 --> 00:00:41,010
+Tracking deadlines? Now we’re talking!
+
+16
+00:00:41,250 --> 00:00:42,740
+Let’s narrow it down.
+
+17
+00:00:42,740 --> 00:00:45,180
+Just the dates of my exams.
+
+18
+00:00:46,010 --> 00:00:49,080
+Three edits. No waiting for another reply!
+
+19
+00:00:49,300 --> 00:00:51,800
+Let’s go with a website. Zero budget.
+
+20
+00:00:51,880 --> 00:00:54,480
+Deadline? End of the semester.
+
+21
+00:00:55,070 --> 00:00:58,700
+You know what?
+Let’s make it a mobile app instead!
+
+22
+00:00:59,310 --> 00:01:03,040
+The website’s history.
+My budget and deadline stay put.
+
+23
+00:01:03,250 --> 00:01:07,070
+How often should we pull
+exam dates from the school system?
+
+24
+00:01:07,650 --> 00:01:11,690
+Wait a second. Will the school even
+give us access to that data?
+
+25
+00:01:12,030 --> 00:01:16,390
+So first, let’s check if we can
+subscribe to the school’s calendar.
+
+26
+00:01:17,220 --> 00:01:20,490
+I’ve confirmed the next step,
+not the outcome.
+
+27
+00:01:20,830 --> 00:01:22,410
+That’s enough to share!
+
+28
+00:01:22,640 --> 00:01:23,890
+Here’s our brief!
+
+29
+00:01:23,890 --> 00:01:27,210
+Decisions, suggestions,
+and open questions, all separate.
+
+30
+00:01:27,400 --> 00:01:31,500
+I can send the team this PDF
+instead of a chat history!
+
+31
+00:01:32,400 --> 00:01:34,220
+We brought two steps together.
+
+32
+00:01:34,260 --> 00:01:38,180
+Explore ideas and challenge
+assumptions in one conversation!
+
+33
+00:01:38,440 --> 00:01:40,290
+The model suggests changes.
+
+34
+00:01:40,290 --> 00:01:43,280
+The code checks quotes and dependencies.
+
+35
+00:01:43,960 --> 00:01:45,480
+Three scripted tests.
+
+36
+00:01:45,480 --> 00:01:48,980
+Ten model calls for GPT. Ten for Claude.
+
+37
+00:01:49,070 --> 00:01:50,660
+Our agent? Seven!
+
+38
+00:01:50,660 --> 00:01:53,080
+It built each brief
+from the saved decisions.
+
+39
+00:01:53,350 --> 00:01:55,090
+Now we know what to build.
+
+40
+00:01:55,170 --> 00:01:57,720
+The AI suggests. We decide!

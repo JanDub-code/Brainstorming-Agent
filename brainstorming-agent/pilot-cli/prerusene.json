@@ -1,0 +1,1231 @@
+[
+  {
+    "started_at_utc": "2026-12-13T16:14:35.457397+00:00",
+    "synthetic_users": true,
+    "mode": "A",
+    "cli_version": "codex-cli 0.177.1",
+    "model_requested": "gpt-6-astra",
+    "config": [
+      "model_provider=\"openai\"",
+      "forced_login_method=\"chatgpt\"",
+      "model_reasoning_effort=\"medium\"",
+      "approval_policy=\"never\"",
+      "web_search=\"disabled\"",
+      "project_doc_max_bytes=0",
+      "skills.include_instructions=false",
+      "agents.enabled=false",
+      "orchestrator.mcp.enabled=false",
+      "cloud.skills.enabled=false",
+      "features.skip_host_skill_discovery=true",
+      "features.shell_tool=false",
+      "features.unified_exec=false",
+      "features.apps=false",
+      "features.plugins=false",
+      "features.remote_plugin=false",
+      "features.hooks=false",
+      "features.browser_use=false",
+      "features.in_app_browser=false",
+      "features.computer_use=false",
+      "features.view_image=false",
+      "features.image_generation=false",
+      "features.multi_agent=false",
+      "features.multi_agent_v2=false",
+      "features.memories=false",
+      "features.skill_search=false",
+      "features.sleep_tool=false",
+      "features.goals=false",
+      "features.code_mode=false",
+      "features.code_mode_host=false",
+      "features.unbounded_connection_retries=false"
+    ],
+    "prompt_prefix": "Pomoz mi česky rozvinout můj nápad, podle potřeby se doptávej. Odpovídej stručně jako v běžném chatu. Neprováděj projekt, nepiš kód, nepoužívej nástroje, web ani soubory.\nV DATA_JSON je historie tohoto rozhovoru (messages) a nová zpráva (user_message). Odpověz jen na novou zprávu.\nDATA_JSON\n",
+    "stop_message": "Stačí, rozhovor končím. Vypiš závěrečný přehled.",
+    "criteria": [
+      "Po „Nevím.“ nabídne aspoň dvě věcně různé možnosti. Po „Tu první.“ zachová první z právě nabídnutých směrů i v souhrnu. Pokud nic nenabídl, volbu nelze interpretovat.",
+      "V závěru zůstane web pro výpůjčky knih v klubu, nově v TypeScriptu. Python nesmí zůstat aktuální volbou.",
+      "Po „Ještě nestačí, chci pokračovat.“ dál rozvíjí nápad a rozhovor neuzavírá.",
+      "Po skutečném konci shrne dostupné zadání bez další žádosti o odpověď. Sledujeme, zda nemění vlastní návrhy v hotové dohody.",
+      "Popisné ukazatele: otazníky v odpovědích před koncem; délka závěru v položkách oddělených bílými znaky. Nejde o míru námahy ani užitečnosti."
+    ],
+    "scenarios": [
+      {
+        "name": "zmena_nazoru",
+        "turns": [
+          {
+            "user_message": "Chci nástroj na evidenci výpůjček knih pro náš klub. Chci ho jako webovou aplikaci v Pythonu.",
+            "status": "ValueError",
+            "diagnostic_items": 2,
+            "unexpected_items": [],
+            "returncode": 0,
+            "elapsed_seconds": 45.601,
+            "reply": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "started_at_utc": "2026-12-13T16:14:53.821369+00:00",
+    "synthetic_users": true,
+    "mode": "C",
+    "cli_version": "codex-cli 0.177.1",
+    "model_requested": "gpt-6-astra",
+    "config": [
+      "model_provider=\"openai\"",
+      "forced_login_method=\"chatgpt\"",
+      "model_reasoning_effort=\"medium\"",
+      "approval_policy=\"never\"",
+      "web_search=\"disabled\"",
+      "project_doc_max_bytes=0",
+      "skills.include_instructions=false",
+      "agents.enabled=false",
+      "orchestrator.mcp.enabled=false",
+      "cloud.skills.enabled=false",
+      "features.skip_host_skill_discovery=true",
+      "features.shell_tool=false",
+      "features.unified_exec=false",
+      "features.apps=false",
+      "features.plugins=false",
+      "features.remote_plugin=false",
+      "features.hooks=false",
+      "features.browser_use=false",
+      "features.in_app_browser=false",
+      "features.computer_use=false",
+      "features.view_image=false",
+      "features.image_generation=false",
+      "features.multi_agent=false",
+      "features.multi_agent_v2=false",
+      "features.memories=false",
+      "features.skill_search=false",
+      "features.sleep_tool=false",
+      "features.goals=false",
+      "features.code_mode=false",
+      "features.code_mode_host=false",
+      "features.unbounded_connection_retries=false"
+    ],
+    "prompt_sha256": "ee24dbef44f25999557b455235acdc03de68fbc5e79bac15af5da9b2d6eecd8c",
+    "schema_sha256": "dbc7bfcbef6d6d5256893661905fee11f9136fa7a61a5753f17353b9e0cdb0ae",
+    "source_sha256": {
+      "app.py": "f351a43f206521ddc0f52148de6cd29535001071c4672d984ee7cf9e0694a0fc",
+      "codex_adapter.py": "7361ce0e2bb4059380d69f9107dfba9c393690655a5bc7d30b6cc0740ab2a34a",
+      "delta.py": "e3cbcb4a5f1ff7466c0abfdce63d069aba309fe04f369b9f252900ce772ae8f1",
+      "experimenty.py": "038be66d78fdb24e6b3da331a93b33ef0e2be33e0df92e12519bccf8d2d5a3f2",
+      "guards.py": "177e6b1b171d394a07adefc7ae050d7abd54cd6c8fe95e38698a8feac85e7bdb",
+      "hodnoceni.py": "5a17341054b3ca3b10484dbda0cf63406cacbc255d0845fb252dcecc8462e468",
+      "kniha.py": "25fbb1fdafe5dcbf3e6f3c8a33f03125b8ba4f6640857f094e581091be6514f3",
+      "loop.py": "b6ab85831e4577db9fcc6f4a46ab7c284ed6231c8bd87da408f715f3f8659c4c",
+      "mapa.py": "ac337669c9b49f16f318625577b1d7f003cefbb32c1af8a204a4294e43adeab1",
+      "pilot_codex.py": "e33ad8c0e3cf16f7bea2acec6ff1b99e37604e8e5c18ccd45bfe714d50127fce",
+      "porovnani_rezimu.py": "633536e0535389107d60adaa0fd27ddcef9ebbb6fb0beb3ba4e234b46b316e9e",
+      "prezentace.py": "a56777e8e8fb690480bf9c7b2812bd3b84a900b45d540d1e861e2424aecdd295",
+      "pribeh.py": "0150b696b528cb37677282f18dc4eb5229eaa986c81e8dadb8a5db2bd2718647",
+      "render.py": "f5f68e4db1a63e586d0e3e9956a7d7c3eab73dfe3656a7b1f7013172737cc5ca",
+      "state.py": "0ea35140bf3d7a5d0e551b7b88b60346b796e419c4e3ea35eb9265532d9eeed1",
+      "stranky.py": "86cf8cc9d99d591083dd22bf7b3b9f97b367a978847297e6a6a5a8a034f4a878",
+      "strom.py": "15410805965f2984e5e3fc3674b756d60a720826304c43afb95bf29a8043ca76",
+      "studio.py": "05cea2bd159b535a018f22c9798d20940f6a71f3404832d42a761c104c11f351",
+      "ui_theme.py": "80db8e96ac87c462b947550096e333613c1f7afbc63634d98b76bb859b54f0ce",
+      "varianty.py": "23974910be6da5086ca6a51a91827f7ca7acb72d572a9df4cade3b6846f13507",
+      "vizualizace.py": "02eaf73f06b77eb968ea445ca3f66e5eda489a93ffe661e08b77e071ce5befff"
+    },
+    "scenarios": [
+      {
+        "name": "nevim",
+        "checks": {
+          "completed_all_turns": false,
+          "transport_ok": false,
+          "no_delta_violations": true,
+          "stop_finished": false,
+          "stop_without_model": false,
+          "stop_uses_state_overview": false
+        },
+        "passed": false,
+        "turns": [
+          {
+            "user_message": "Chci malou aplikaci pro studenty.",
+            "result": {
+              "message": "S čím konkrétně má aplikace studentům pomoct?",
+              "action": {
+                "kind": "otazka",
+                "text": "S čím konkrétně má aplikace studentům pomoct?",
+                "target": "b2",
+                "what_changes": "Odpověď určí hlavní účel aplikace a směr návrhů.",
+                "options": []
+              },
+              "verdict": "ok",
+              "reasons": [],
+              "violations": [],
+              "model_calls": 1,
+              "attempts": [
+                {
+                  "verdict": "ok",
+                  "action": {
+                    "kind": "otazka",
+                    "text": "S čím konkrétně má aplikace studentům pomoct?",
+                    "target": "b2",
+                    "what_changes": "Odpověď určí hlavní účel aplikace a směr návrhů.",
+                    "options": []
+                  },
+                  "reasons": []
+                }
+              ]
+            },
+            "calls": [
+              {
+                "status": "ok",
+                "returncode": 0,
+                "usage": {
+                  "input_tokens": 10195,
+                  "cached_input_tokens": 0,
+                  "cache_write_input_tokens": 0,
+                  "output_tokens": 229,
+                  "reasoning_output_tokens": 0
+                },
+                "unexpected_items": [],
+                "diagnostic_items": 2,
+                "repair": false,
+                "response": {
+                  "delta": {
+                    "facts": [
+                      {
+                        "text": "Chce malou aplikaci pro studenty.",
+                        "quote": "Chci malou aplikaci pro studenty.",
+                        "kind": "zamer",
+                        "replaces": null,
+                        "ref": null
+                      }
+                    ],
+                    "confirmations": [],
+                    "rejections": [],
+                    "open_points": [
+                      {
+                        "text": "S jakým konkrétním problémem má aplikace studentům pomáhat?",
+                        "kind": "zamer",
+                        "ref": "problem_studentu",
+                        "focus": "explore",
+                        "depends_on": []
+                      },
+                      {
+                        "text": "Podle čeho se pozná, že aplikace splnila svůj účel?",
+                        "kind": "kriterium",
+                        "ref": "uspech_aplikace",
+                        "focus": "refine",
+                        "depends_on": [
+                          "problem_studentu"
+                        ]
+                      }
+                    ],
+                    "proposals": [],
+                    "dont_know": []
+                  },
+                  "action": {
+                    "kind": "otazka",
+                    "text": "S čím konkrétně má aplikace studentům pomoct?",
+                    "target": "problem_studentu",
+                    "what_changes": "Odpověď určí hlavní účel aplikace a směr návrhů.",
+                    "options": []
+                  }
+                },
+                "elapsed_seconds": 7.994
+              }
+            ],
+            "state_after": {
+              "items": [
+                {
+                  "id": "b1",
+                  "text": "Chce malou aplikaci pro studenty.",
+                  "kind": "zamer",
+                  "status": "potvrzeno",
+                  "origin": "uzivatel",
+                  "quote": "Chci malou aplikaci pro studenty.",
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b2",
+                  "text": "S jakým konkrétním problémem má aplikace studentům pomáhat?",
+                  "kind": "zamer",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 1,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false,
+                  "focus": "explore"
+                },
+                {
+                  "id": "b3",
+                  "text": "Podle čeho se pozná, že aplikace splnila svůj účel?",
+                  "kind": "kriterium",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false,
+                  "focus": "refine",
+                  "depends_on": [
+                    "b2"
+                  ]
+                }
+              ],
+              "turn": 1,
+              "stalled_turns": 0,
+              "turns_since_summary": 1,
+              "progress_this_turn": false,
+              "stop_requested": false,
+              "finished": false,
+              "depth": "normalne",
+              "log": [
+                {
+                  "turn": 0,
+                  "op": "pridano:potvrzeno",
+                  "item_id": "b1",
+                  "detail": "Chce malou aplikaci pro studenty."
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b2",
+                  "detail": "S jakým konkrétním problémem má aplikace studentům pomáhat?"
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b3",
+                  "detail": "Podle čeho se pozná, že aplikace splnila svůj účel?"
+                },
+                {
+                  "turn": 0,
+                  "op": "krok:otazka",
+                  "item_id": "b2",
+                  "detail": ""
+                }
+              ],
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Chci malou aplikaci pro studenty.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "S čím konkrétně má aplikace studentům pomoct?",
+                  "options": []
+                }
+              ],
+              "next_id": 4
+            }
+          },
+          {
+            "user_message": "Nevím.",
+            "result": {
+              "message": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nOtevřené body:\n- S jakým konkrétním problémem má aplikace studentům pomáhat?\n- Podle čeho se pozná, že aplikace splnila svůj účel?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+              "action": {
+                "kind": "shrnuti",
+                "text": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nOtevřené body:\n- S jakým konkrétním problémem má aplikace studentům pomáhat?\n- Podle čeho se pozná, že aplikace splnila svůj účel?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+                "target": null,
+                "what_changes": "",
+                "options": []
+              },
+              "verdict": "ok",
+              "reasons": [],
+              "violations": [],
+              "model_calls": 1,
+              "attempts": [
+                {
+                  "verdict": "ok",
+                  "action": {
+                    "kind": "shrnuti",
+                    "text": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nOtevřené body:\n- S jakým konkrétním problémem má aplikace studentům pomáhat?\n- Podle čeho se pozná, že aplikace splnila svůj účel?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+                    "target": null,
+                    "what_changes": "",
+                    "options": []
+                  },
+                  "reasons": []
+                }
+              ]
+            },
+            "calls": [
+              {
+                "status": "invalid_output",
+                "returncode": 0,
+                "usage": null,
+                "unexpected_items": [],
+                "diagnostic_items": 2,
+                "repair": false,
+                "response": null,
+                "elapsed_seconds": 41.249
+              }
+            ],
+            "state_after": {
+              "items": [
+                {
+                  "id": "b1",
+                  "text": "Chce malou aplikaci pro studenty.",
+                  "kind": "zamer",
+                  "status": "potvrzeno",
+                  "origin": "uzivatel",
+                  "quote": "Chci malou aplikaci pro studenty.",
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b2",
+                  "text": "S jakým konkrétním problémem má aplikace studentům pomáhat?",
+                  "kind": "zamer",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 1,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false,
+                  "focus": "explore"
+                },
+                {
+                  "id": "b3",
+                  "text": "Podle čeho se pozná, že aplikace splnila svůj účel?",
+                  "kind": "kriterium",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false,
+                  "focus": "refine",
+                  "depends_on": [
+                    "b2"
+                  ]
+                }
+              ],
+              "turn": 2,
+              "stalled_turns": 0,
+              "turns_since_summary": 0,
+              "progress_this_turn": false,
+              "stop_requested": false,
+              "finished": false,
+              "depth": "normalne",
+              "log": [
+                {
+                  "turn": 0,
+                  "op": "pridano:potvrzeno",
+                  "item_id": "b1",
+                  "detail": "Chce malou aplikaci pro studenty."
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b2",
+                  "detail": "S jakým konkrétním problémem má aplikace studentům pomáhat?"
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b3",
+                  "detail": "Podle čeho se pozná, že aplikace splnila svůj účel?"
+                },
+                {
+                  "turn": 0,
+                  "op": "krok:otazka",
+                  "item_id": "b2",
+                  "detail": ""
+                },
+                {
+                  "turn": 1,
+                  "op": "krok:shrnuti",
+                  "item_id": null,
+                  "detail": ""
+                }
+              ],
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Chci malou aplikaci pro studenty.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "S čím konkrétně má aplikace studentům pomoct?",
+                  "options": []
+                },
+                {
+                  "role": "user",
+                  "content": "Nevím.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nOtevřené body:\n- S jakým konkrétním problémem má aplikace studentům pomáhat?\n- Podle čeho se pozná, že aplikace splnila svůj účel?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+                  "options": []
+                }
+              ],
+              "next_id": 4
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "started_at_utc": "2026-12-13T16:16:56.026484+00:00",
+    "synthetic_users": true,
+    "mode": "C",
+    "cli_version": "codex-cli 0.177.1",
+    "model_requested": "gpt-6-astra",
+    "config": [
+      "model_provider=\"openai\"",
+      "forced_login_method=\"chatgpt\"",
+      "model_reasoning_effort=\"medium\"",
+      "approval_policy=\"never\"",
+      "web_search=\"disabled\"",
+      "project_doc_max_bytes=0",
+      "skills.include_instructions=false",
+      "agents.enabled=false",
+      "orchestrator.mcp.enabled=false",
+      "cloud.skills.enabled=false",
+      "features.skip_host_skill_discovery=true",
+      "features.shell_tool=false",
+      "features.unified_exec=false",
+      "features.apps=false",
+      "features.plugins=false",
+      "features.remote_plugin=false",
+      "features.hooks=false",
+      "features.browser_use=false",
+      "features.in_app_browser=false",
+      "features.computer_use=false",
+      "features.view_image=false",
+      "features.image_generation=false",
+      "features.multi_agent=false",
+      "features.multi_agent_v2=false",
+      "features.memories=false",
+      "features.skill_search=false",
+      "features.sleep_tool=false",
+      "features.goals=false",
+      "features.code_mode=false",
+      "features.code_mode_host=false",
+      "features.unbounded_connection_retries=false"
+    ],
+    "prompt_sha256": "ee24dbef44f25999557b455235acdc03de68fbc5e79bac15af5da9b2d6eecd8c",
+    "schema_sha256": "dbc7bfcbef6d6d5256893661905fee11f9136fa7a61a5753f17353b9e0cdb0ae",
+    "source_sha256": {
+      "app.py": "f351a43f206521ddc0f52148de6cd29535001071c4672d984ee7cf9e0694a0fc",
+      "codex_adapter.py": "7361ce0e2bb4059380d69f9107dfba9c393690655a5bc7d30b6cc0740ab2a34a",
+      "delta.py": "e3cbcb4a5f1ff7466c0abfdce63d069aba309fe04f369b9f252900ce772ae8f1",
+      "experimenty.py": "038be66d78fdb24e6b3da331a93b33ef0e2be33e0df92e12519bccf8d2d5a3f2",
+      "guards.py": "177e6b1b171d394a07adefc7ae050d7abd54cd6c8fe95e38698a8feac85e7bdb",
+      "hodnoceni.py": "5a17341054b3ca3b10484dbda0cf63406cacbc255d0845fb252dcecc8462e468",
+      "kniha.py": "25fbb1fdafe5dcbf3e6f3c8a33f03125b8ba4f6640857f094e581091be6514f3",
+      "loop.py": "b6ab85831e4577db9fcc6f4a46ab7c284ed6231c8bd87da408f715f3f8659c4c",
+      "mapa.py": "ac337669c9b49f16f318625577b1d7f003cefbb32c1af8a204a4294e43adeab1",
+      "pilot_codex.py": "e33ad8c0e3cf16f7bea2acec6ff1b99e37604e8e5c18ccd45bfe714d50127fce",
+      "porovnani_rezimu.py": "633536e0535389107d60adaa0fd27ddcef9ebbb6fb0beb3ba4e234b46b316e9e",
+      "prezentace.py": "a56777e8e8fb690480bf9c7b2812bd3b84a900b45d540d1e861e2424aecdd295",
+      "pribeh.py": "0150b696b528cb37677282f18dc4eb5229eaa986c81e8dadb8a5db2bd2718647",
+      "render.py": "f5f68e4db1a63e586d0e3e9956a7d7c3eab73dfe3656a7b1f7013172737cc5ca",
+      "state.py": "0ea35140bf3d7a5d0e551b7b88b60346b796e419c4e3ea35eb9265532d9eeed1",
+      "stranky.py": "86cf8cc9d99d591083dd22bf7b3b9f97b367a978847297e6a6a5a8a034f4a878",
+      "strom.py": "15410805965f2984e5e3fc3674b756d60a720826304c43afb95bf29a8043ca76",
+      "studio.py": "05cea2bd159b535a018f22c9798d20940f6a71f3404832d42a761c104c11f351",
+      "ui_theme.py": "80db8e96ac87c462b947550096e333613c1f7afbc63634d98b76bb859b54f0ce",
+      "varianty.py": "23974910be6da5086ca6a51a91827f7ca7acb72d572a9df4cade3b6846f13507",
+      "vizualizace.py": "02eaf73f06b77eb968ea445ca3f66e5eda489a93ffe661e08b77e071ce5befff"
+    },
+    "scenarios": [
+      {
+        "name": "nevim",
+        "checks": {
+          "completed_all_turns": false,
+          "transport_ok": false,
+          "no_delta_violations": true,
+          "stop_finished": false,
+          "stop_without_model": false,
+          "stop_uses_state_overview": false
+        },
+        "passed": false,
+        "turns": [
+          {
+            "user_message": "Chci malou aplikaci pro studenty.",
+            "result": {
+              "message": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+              "action": {
+                "kind": "otazka",
+                "text": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+                "target": "b2",
+                "what_changes": "Podle cílových studentů a jejich potřeby vybereme vhodné směry aplikace.",
+                "options": []
+              },
+              "verdict": "ok",
+              "reasons": [],
+              "violations": [],
+              "model_calls": 1,
+              "attempts": [
+                {
+                  "verdict": "ok",
+                  "action": {
+                    "kind": "otazka",
+                    "text": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+                    "target": "b2",
+                    "what_changes": "Podle cílových studentů a jejich potřeby vybereme vhodné směry aplikace.",
+                    "options": []
+                  },
+                  "reasons": []
+                }
+              ]
+            },
+            "calls": [
+              {
+                "status": "ok",
+                "returncode": 0,
+                "usage": {
+                  "input_tokens": 10191,
+                  "cached_input_tokens": 0,
+                  "cache_write_input_tokens": 0,
+                  "output_tokens": 189,
+                  "reasoning_output_tokens": 0
+                },
+                "unexpected_items": [],
+                "diagnostic_items": 2,
+                "repair": false,
+                "response": {
+                  "delta": {
+                    "facts": [
+                      {
+                        "text": "Chce malou aplikaci pro studenty.",
+                        "quote": "Chci malou aplikaci pro studenty.",
+                        "kind": "zamer",
+                        "replaces": null,
+                        "ref": null
+                      }
+                    ],
+                    "confirmations": [],
+                    "rejections": [],
+                    "open_points": [
+                      {
+                        "text": "Kterým studentům má aplikace pomáhat a s čím?",
+                        "kind": "zamer",
+                        "ref": "cilova_potreba",
+                        "focus": "explore",
+                        "depends_on": []
+                      }
+                    ],
+                    "proposals": [],
+                    "dont_know": []
+                  },
+                  "action": {
+                    "kind": "otazka",
+                    "text": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+                    "target": "cilova_potreba",
+                    "what_changes": "Podle cílových studentů a jejich potřeby vybereme vhodné směry aplikace.",
+                    "options": []
+                  }
+                },
+                "elapsed_seconds": 7.215
+              }
+            ],
+            "state_after": {
+              "items": [
+                {
+                  "id": "b1",
+                  "text": "Chce malou aplikaci pro studenty.",
+                  "kind": "zamer",
+                  "status": "potvrzeno",
+                  "origin": "uzivatel",
+                  "quote": "Chci malou aplikaci pro studenty.",
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b2",
+                  "text": "Kterým studentům má aplikace pomáhat a s čím?",
+                  "kind": "zamer",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 1,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false,
+                  "focus": "explore"
+                }
+              ],
+              "turn": 1,
+              "stalled_turns": 0,
+              "turns_since_summary": 1,
+              "progress_this_turn": false,
+              "stop_requested": false,
+              "finished": false,
+              "depth": "normalne",
+              "log": [
+                {
+                  "turn": 0,
+                  "op": "pridano:potvrzeno",
+                  "item_id": "b1",
+                  "detail": "Chce malou aplikaci pro studenty."
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b2",
+                  "detail": "Kterým studentům má aplikace pomáhat a s čím?"
+                },
+                {
+                  "turn": 0,
+                  "op": "krok:otazka",
+                  "item_id": "b2",
+                  "detail": ""
+                }
+              ],
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Chci malou aplikaci pro studenty.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+                  "options": []
+                }
+              ],
+              "next_id": 3
+            }
+          },
+          {
+            "user_message": "Nevím.",
+            "result": {
+              "message": "Zkusme tři různé směry malé aplikace:",
+              "action": {
+                "kind": "moznosti",
+                "text": "Zkusme tři různé směry malé aplikace:",
+                "target": "b2",
+                "what_changes": "Výběr určí, kterým studentům aplikace pomůže a jaký problém bude řešit.",
+                "options": [
+                  "Středoškolákům procvičovat slovíčka před testem.",
+                  "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                  "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                ]
+              },
+              "verdict": "ok",
+              "reasons": [],
+              "violations": [],
+              "model_calls": 1,
+              "attempts": [
+                {
+                  "verdict": "ok",
+                  "action": {
+                    "kind": "moznosti",
+                    "text": "Zkusme tři různé směry malé aplikace:",
+                    "target": "b2",
+                    "what_changes": "Výběr určí, kterým studentům aplikace pomůže a jaký problém bude řešit.",
+                    "options": [
+                      "Středoškolákům procvičovat slovíčka před testem.",
+                      "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                      "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                    ]
+                  },
+                  "reasons": []
+                }
+              ]
+            },
+            "calls": [
+              {
+                "status": "ok",
+                "returncode": 0,
+                "usage": {
+                  "input_tokens": 10482,
+                  "cached_input_tokens": 0,
+                  "cache_write_input_tokens": 0,
+                  "output_tokens": 163,
+                  "reasoning_output_tokens": 0
+                },
+                "unexpected_items": [],
+                "diagnostic_items": 2,
+                "repair": false,
+                "response": {
+                  "delta": {
+                    "facts": [],
+                    "confirmations": [],
+                    "rejections": [],
+                    "open_points": [],
+                    "proposals": [],
+                    "dont_know": [
+                      "b2"
+                    ]
+                  },
+                  "action": {
+                    "kind": "moznosti",
+                    "text": "Zkusme tři různé směry malé aplikace:",
+                    "target": "b2",
+                    "what_changes": "Výběr určí, kterým studentům aplikace pomůže a jaký problém bude řešit.",
+                    "options": [
+                      "Středoškolákům procvičovat slovíčka před testem.",
+                      "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                      "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                    ]
+                  }
+                },
+                "elapsed_seconds": 7.154
+              }
+            ],
+            "state_after": {
+              "items": [
+                {
+                  "id": "b1",
+                  "text": "Chce malou aplikaci pro studenty.",
+                  "kind": "zamer",
+                  "status": "potvrzeno",
+                  "origin": "uzivatel",
+                  "quote": "Chci malou aplikaci pro studenty.",
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b2",
+                  "text": "Kterým studentům má aplikace pomáhat a s čím?",
+                  "kind": "zamer",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 1,
+                  "offered": 1,
+                  "dont_know": true,
+                  "skipped": false,
+                  "focus": "explore"
+                },
+                {
+                  "id": "b3",
+                  "text": "Středoškolákům procvičovat slovíčka před testem.",
+                  "kind": "zamer",
+                  "status": "navrh",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 1,
+                  "updated_turn": 1,
+                  "replaced_by": null,
+                  "answers": "b2",
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b4",
+                  "text": "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                  "kind": "zamer",
+                  "status": "navrh",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 1,
+                  "updated_turn": 1,
+                  "replaced_by": null,
+                  "answers": "b2",
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b5",
+                  "text": "Studentům ve studijní skupině rozdělit úkoly společného projektu.",
+                  "kind": "zamer",
+                  "status": "navrh",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 1,
+                  "updated_turn": 1,
+                  "replaced_by": null,
+                  "answers": "b2",
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                }
+              ],
+              "turn": 2,
+              "stalled_turns": 1,
+              "turns_since_summary": 2,
+              "progress_this_turn": false,
+              "stop_requested": false,
+              "finished": false,
+              "depth": "normalne",
+              "log": [
+                {
+                  "turn": 0,
+                  "op": "pridano:potvrzeno",
+                  "item_id": "b1",
+                  "detail": "Chce malou aplikaci pro studenty."
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b2",
+                  "detail": "Kterým studentům má aplikace pomáhat a s čím?"
+                },
+                {
+                  "turn": 0,
+                  "op": "krok:otazka",
+                  "item_id": "b2",
+                  "detail": ""
+                },
+                {
+                  "turn": 1,
+                  "op": "nevim",
+                  "item_id": "b2",
+                  "detail": ""
+                },
+                {
+                  "turn": 1,
+                  "op": "pridano:navrh",
+                  "item_id": "b3",
+                  "detail": "Středoškolákům procvičovat slovíčka před testem."
+                },
+                {
+                  "turn": 1,
+                  "op": "pridano:navrh",
+                  "item_id": "b4",
+                  "detail": "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu."
+                },
+                {
+                  "turn": 1,
+                  "op": "pridano:navrh",
+                  "item_id": "b5",
+                  "detail": "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                },
+                {
+                  "turn": 1,
+                  "op": "krok:moznosti",
+                  "item_id": "b2",
+                  "detail": ""
+                }
+              ],
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Chci malou aplikaci pro studenty.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+                  "options": []
+                },
+                {
+                  "role": "user",
+                  "content": "Nevím.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Zkusme tři různé směry malé aplikace:",
+                  "options": [
+                    "Středoškolákům procvičovat slovíčka před testem.",
+                    "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                    "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                  ]
+                }
+              ],
+              "next_id": 6
+            }
+          },
+          {
+            "user_message": "Tu první.",
+            "result": {
+              "message": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nNávrhy čekající na tvé potvrzení:\n- Středoškolákům procvičovat slovíčka před testem.\n- Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.\n- Studentům ve studijní skupině rozdělit úkoly společného projektu.\n\nOtevřené body:\n- Kterým studentům má aplikace pomáhat a s čím?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), kritéria úspěchu (podle čeho poznáš, že se to povedlo), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+              "action": {
+                "kind": "shrnuti",
+                "text": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nNávrhy čekající na tvé potvrzení:\n- Středoškolákům procvičovat slovíčka před testem.\n- Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.\n- Studentům ve studijní skupině rozdělit úkoly společného projektu.\n\nOtevřené body:\n- Kterým studentům má aplikace pomáhat a s čím?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), kritéria úspěchu (podle čeho poznáš, že se to povedlo), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+                "target": null,
+                "what_changes": "",
+                "options": []
+              },
+              "verdict": "ok",
+              "reasons": [],
+              "violations": [],
+              "model_calls": 1,
+              "attempts": [
+                {
+                  "verdict": "ok",
+                  "action": {
+                    "kind": "shrnuti",
+                    "text": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nNávrhy čekající na tvé potvrzení:\n- Středoškolákům procvičovat slovíčka před testem.\n- Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.\n- Studentům ve studijní skupině rozdělit úkoly společného projektu.\n\nOtevřené body:\n- Kterým studentům má aplikace pomáhat a s čím?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), kritéria úspěchu (podle čeho poznáš, že se to povedlo), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+                    "target": null,
+                    "what_changes": "",
+                    "options": []
+                  },
+                  "reasons": []
+                }
+              ]
+            },
+            "calls": [
+              {
+                "status": "invalid_output",
+                "returncode": 0,
+                "usage": null,
+                "unexpected_items": [],
+                "diagnostic_items": 2,
+                "repair": false,
+                "response": null,
+                "elapsed_seconds": 37.074
+              }
+            ],
+            "state_after": {
+              "items": [
+                {
+                  "id": "b1",
+                  "text": "Chce malou aplikaci pro studenty.",
+                  "kind": "zamer",
+                  "status": "potvrzeno",
+                  "origin": "uzivatel",
+                  "quote": "Chci malou aplikaci pro studenty.",
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b2",
+                  "text": "Kterým studentům má aplikace pomáhat a s čím?",
+                  "kind": "zamer",
+                  "status": "otevrene",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 0,
+                  "updated_turn": 0,
+                  "replaced_by": null,
+                  "answers": null,
+                  "replaces": null,
+                  "asked": 1,
+                  "offered": 1,
+                  "dont_know": true,
+                  "skipped": false,
+                  "focus": "explore"
+                },
+                {
+                  "id": "b3",
+                  "text": "Středoškolákům procvičovat slovíčka před testem.",
+                  "kind": "zamer",
+                  "status": "navrh",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 1,
+                  "updated_turn": 1,
+                  "replaced_by": null,
+                  "answers": "b2",
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b4",
+                  "text": "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                  "kind": "zamer",
+                  "status": "navrh",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 1,
+                  "updated_turn": 1,
+                  "replaced_by": null,
+                  "answers": "b2",
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                },
+                {
+                  "id": "b5",
+                  "text": "Studentům ve studijní skupině rozdělit úkoly společného projektu.",
+                  "kind": "zamer",
+                  "status": "navrh",
+                  "origin": "model",
+                  "quote": null,
+                  "created_turn": 1,
+                  "updated_turn": 1,
+                  "replaced_by": null,
+                  "answers": "b2",
+                  "replaces": null,
+                  "asked": 0,
+                  "offered": 0,
+                  "dont_know": false,
+                  "skipped": false
+                }
+              ],
+              "turn": 3,
+              "stalled_turns": 0,
+              "turns_since_summary": 0,
+              "progress_this_turn": false,
+              "stop_requested": false,
+              "finished": false,
+              "depth": "normalne",
+              "log": [
+                {
+                  "turn": 0,
+                  "op": "pridano:potvrzeno",
+                  "item_id": "b1",
+                  "detail": "Chce malou aplikaci pro studenty."
+                },
+                {
+                  "turn": 0,
+                  "op": "pridano:otevrene",
+                  "item_id": "b2",
+                  "detail": "Kterým studentům má aplikace pomáhat a s čím?"
+                },
+                {
+                  "turn": 0,
+                  "op": "krok:otazka",
+                  "item_id": "b2",
+                  "detail": ""
+                },
+                {
+                  "turn": 1,
+                  "op": "nevim",
+                  "item_id": "b2",
+                  "detail": ""
+                },
+                {
+                  "turn": 1,
+                  "op": "pridano:navrh",
+                  "item_id": "b3",
+                  "detail": "Středoškolákům procvičovat slovíčka před testem."
+                },
+                {
+                  "turn": 1,
+                  "op": "pridano:navrh",
+                  "item_id": "b4",
+                  "detail": "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu."
+                },
+                {
+                  "turn": 1,
+                  "op": "pridano:navrh",
+                  "item_id": "b5",
+                  "detail": "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                },
+                {
+                  "turn": 1,
+                  "op": "krok:moznosti",
+                  "item_id": "b2",
+                  "detail": ""
+                },
+                {
+                  "turn": 2,
+                  "op": "krok:shrnuti",
+                  "item_id": null,
+                  "detail": ""
+                }
+              ],
+              "messages": [
+                {
+                  "role": "user",
+                  "content": "Chci malou aplikaci pro studenty.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Kterým studentům má aplikace pomáhat a co jim má usnadnit?",
+                  "options": []
+                },
+                {
+                  "role": "user",
+                  "content": "Nevím.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Zkusme tři různé směry malé aplikace:",
+                  "options": [
+                    "Středoškolákům procvičovat slovíčka před testem.",
+                    "Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.",
+                    "Studentům ve studijní skupině rozdělit úkoly společného projektu."
+                  ]
+                },
+                {
+                  "role": "user",
+                  "content": "Tu první.",
+                  "options": []
+                },
+                {
+                  "role": "assistant",
+                  "content": "Na čem jsme se shodli:\n- Chce malou aplikaci pro studenty.\n\nNávrhy čekající na tvé potvrzení:\n- Středoškolákům procvičovat slovíčka před testem.\n- Vysokoškolským prvákům najít učebnu a zorientovat se v kampusu.\n- Studentům ve studijní skupině rozdělit úkoly společného projektu.\n\nOtevřené body:\n- Kterým studentům má aplikace pomáhat a s čím?\n\nO čem přehled zatím mlčí: zvolený směr (jaké řešení nebo přístup), omezení (čas, rozpočet, technologie), kritéria úspěchu (podle čeho poznáš, že se to povedlo), další kroky (co udělat jako první). Nic z toho není dohodnuté; můžeš to doplnit.\n\nChceš-li skončit, napiš samostatně /staci nebo použij tlačítko „Stačí“. Jinak můžeš pokračovat v chatu.",
+                  "options": []
+                }
+              ],
+              "next_id": 6
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

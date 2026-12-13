@@ -1,0 +1,2 @@
+# Stream the MP4 directly from this repository, not a second copy on Pages.
+exclude: [demo.mp4]

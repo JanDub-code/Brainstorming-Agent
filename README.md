@@ -1,6 +1,6 @@
 # Brainstorming Agent
 
-**[▶ Watch the two-minute demo](https://jandub-code.github.io/Brainstorming-Agent/)** · [Project report (PDF, Czech)](docs/report.pdf) · [Run locally](#run-locally) · [Experiment data](brainstorming-agent/pilot-cli)
+**[▶ Watch the two-minute demo](https://jandub-code.github.io/Brainstorming-Agent/)** · [Download MP4](https://raw.githubusercontent.com/JanDub-code/Brainstorming-Agent/main/docs/demo.mp4) · [Project report (PDF, Czech)](docs/report.pdf) · [Run locally](#run-locally) · [Experiment data](brainstorming-agent/pilot-cli)
 
 [![Play the demo: The AI suggests. We decide.](docs/preview.jpg)](https://jandub-code.github.io/Brainstorming-Agent/)
 

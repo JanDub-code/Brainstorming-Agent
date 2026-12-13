@@ -8,10 +8,10 @@ Jan Dub and René Mrákava
 https://jandub-code.github.io/Brainstorming-Agent/
 
 Direct MP4 link:
-https://jandub-code.github.io/Brainstorming-Agent/demo.mp4
+https://raw.githubusercontent.com/JanDub-code/Brainstorming-Agent/main/docs/demo.mp4
 
 3. Project repository and documentation
 https://github.com/JanDub-code/Brainstorming-Agent
 
 Final report (PDF):
-https://jandub-code.github.io/Brainstorming-Agent/report.pdf
+https://github.com/JanDub-code/Brainstorming-Agent/blob/main/docs/report.pdf
